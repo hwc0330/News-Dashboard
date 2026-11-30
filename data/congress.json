@@ -48,7 +48,7 @@
 "issue": "amp_45x",
 "before": "셀 $35/kWh · 모듈 $10/kWh",
 "now": "유지 + 금지 외국기업(PFE) 제한 (OBBBA)",
-"pending": "계류 5건: 지원 확대 5"
+"pending": "계류 6건: 지원 확대 6"
 },
 {
 "label": "캘리포니아 무공해차 규정",
@@ -96,11 +96,11 @@
 "bills": "구리·배전 변압기·블랙매스 등 대상 확대, 광물 채굴 비용 포함 법안",
 "korea": "미국 공장 이익의 핵심 축. 대상 확대는 소재·재활용 자회사에 긍정적, PFE 기준 충족 위해 중국 소재·장비 비중 관리 필요",
 "counts": {
-"지원 확대": 5
+"지원 확대": 6
 },
-"pending": 5,
+"pending": 6,
 "laws": [],
-"n": 5
+"n": 6
 },
 {
 "id": "china",
@@ -343,8 +343,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-11-30T08:56+00:00",
-"updated": "2026-11-30T17:56+09:00",
+"checked": "2026-11-30T22:21+00:00",
+"updated": "2026-12-01T07:21+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -2725,6 +2725,52 @@
 "dir": "축소·폐지",
 "group": "one big beautiful bill act",
 "seen": "",
+"changed": ""
+},
+{
+"id": "119-hr4128",
+"type": "HR",
+"number": "4128",
+"label": "H.R. 4128",
+"chamber": "하원",
+"title": "CIRCUIT Act",
+"full": "Credit Incentives for Resilient Critical Utility Infrastructure and Transformers Act",
+"official": "To amend the Internal Revenue Code of 1986 to expand the advanced manufacturing production credit to include distribution transformers.",
+"official_ko": "1986년 내국세입법을 개정하여 배전 변압기를 포함하도록 첨단 제조 생산 공제를 확대합니다.",
+"url": "https://www.congress.gov/bill/119th-congress/house-bill/4128",
+"introduced": "2025-06-25",
+"latest": "Referred to the House Committee on Ways and Means.",
+"latest_ko": "하원 세입위원회 회부",
+"latest_date": "2025-06-25",
+"stage": 0,
+"sponsor": {
+"name": "Rep. Fry, Russell [R-SC-7]",
+"first": "Russell",
+"last": "Fry",
+"party": "R",
+"state": "SC",
+"id": "F000478"
+},
+"cosponsors": {
+"n": 4,
+"D": 3,
+"R": 1
+},
+"policy_area": "Taxation",
+"topics": [
+"배터리·제조",
+"핵심광물"
+],
+"china": false,
+"summary": "This bill expands the advanced manufacturing production tax credit to include up to 10% of the cost to produce transformers that have an input voltage of 34.5 kilovolts or less, have an output voltage of 600 volts or less, and are rated for operation at a frequency of 60 hertz (i.e., distribution transformers).",
+"summary_ko": "이 법안은 입력 전압이 34.5킬로볼트 이하이고, 출력 전압이 600볼트 이하이며, 주파수 60헤르츠(예: 배전 변압기)에서 작동하도록 등급이 지정된 변압기를 생산하는 데 드는 비용의 최대 10%를 포함하도록 첨단 제조 생산세액공제(45X)를 확대합니다.",
+"updated": "2026-11-30T13:35:02Z",
+"issues": [
+"amp_45x"
+],
+"dir": "지원 확대",
+"group": "credit incentives for resilient critical utility infrastructure and transformers act",
+"seen": "2026-12-01T07:21+09:00",
 "changed": ""
 },
 {
