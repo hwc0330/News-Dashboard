@@ -1,5 +1,48 @@
 [
  {
+  "id": 11557,
+  "date": "11월 30일 월요일",
+  "posted": "2026-11-30T08:38+09:00",
+  "url": "https://t.me/cjdbj/11557",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "삼성SDI, 역대 최대 ESS 입찰 752MW 수주…점유율 63%",
+    "source": "전기신문",
+    "url": "https://han.gl/LPpzu"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "시장",
+    "title": "EU 10월 전기차 등록 27만9799대…휘발유·경유차 합계 추월",
+    "source": "InsideEVs",
+    "url": "https://han.gl/YuhhO"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "폴란드, 계통용 ESS 소유 규제 완화 EU에 요구",
+    "source": "기후에너지경제",
+    "url": "https://han.gl/b2plv"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU, PHEV 전기주행 계수 상향 2030년으로 유예",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/yAWVx"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "미 USTR, 14개국 추가 관세안…중국 20%, 협상 결렬 시 40% 경고",
+    "source": "더구루",
+    "url": "https://han.gl/f6Vre"
+   }
+  ]
+ },
+ {
   "id": 11553,
   "date": "11월 27일 금요일",
   "posted": "2026-11-27T08:08+09:00",
@@ -4264,49 +4307,6 @@
     "title": "테슬라 FSD, 에스토니아 승인…EU 3개국으로 확대",
     "source": "teslarati",
     "url": "https://han.gl/jqOAn"
-   }
-  ]
- },
- {
-  "id": 10988,
-  "date": "5월 29일 금요일",
-  "posted": "2026-05-29T08:37+09:00",
-  "url": "https://t.me/cjdbj/10988",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "정책",
-    "title": "짐바브웨, 14개 핵심광물 국가 지분 의무화",
-    "source": "SMM",
-    "url": "https://han.gl/MTMAu"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "산업",
-    "title": "SQM, 1Q 실적 급등…리튬 판매 전망 상향",
-    "source": "mining weekly",
-    "url": "https://han.gl/EmZbJ"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "산업",
-    "title": "포스코퓨처엠, LFP 양극재 공장 착공…2027년 양산 목표",
-    "source": "경북일보",
-    "url": "https://han.gl/vAUVx"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "정책",
-    "title": "EU, 對中 수입 규제 전략 논의…보복 리스크 경계",
-    "source": "The guardian",
-    "url": "https://han.gl/IZKef"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "아르헨티나 ESS 입찰에 8.3GW 몰려",
-    "source": "cnevpost",
-    "url": "https://han.gl/TVo4e"
    }
   ]
  }
