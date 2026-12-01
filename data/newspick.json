@@ -1,5 +1,48 @@
 [
  {
+  "id": 11558,
+  "date": "12월 1일 화요일",
+  "posted": "2026-12-01T08:18+09:00",
+  "url": "https://t.me/cjdbj/11558",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "LG엔솔, 중국에 ESS 법인 젠솔에너지 설립",
+    "source": "서울경제",
+    "url": "https://han.gl/zGpJ2"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "SK온, 폭스바겐 추가 수주…헝가리 코마롬 2공장 가동률 80%↑",
+    "source": "디일렉",
+    "url": "https://han.gl/pXXDK"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "시장",
+    "title": "중국, 전고체 첫 상용화 무대로 로봇 낙점",
+    "source": "전자신문",
+    "url": "https://han.gl/WdeU6"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "캐나다, 내년 1월 전기차 보조금 5000→4000달러 인하…중국산 제외",
+    "source": "Drive Tesla",
+    "url": "https://han.gl/3WeCU"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "시장",
+    "title": "미국 배터리 설비 12개월간 18.2GW 증가…EIA, 총 55.7GW",
+    "source": "ESS News",
+    "url": "https://han.gl/RFZV2"
+   }
+  ]
+ },
+ {
   "id": 11557,
   "date": "11월 30일 월요일",
   "posted": "2026-11-30T08:38+09:00",
@@ -4264,49 +4307,6 @@
     "title": "플루언스, 지멘스·엔비디아와 AI 데이터센터 전력 협력",
     "source": "한국경제",
     "url": "https://han.gl/Oki7a"
-   }
-  ]
- },
- {
-  "id": 10991,
-  "date": "6월 1일 월요일",
-  "posted": "2026-06-01T08:19+09:00",
-  "url": "https://t.me/cjdbj/10991",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기술",
-    "title": "CATL, 나트륨이온 배터리 양산 개시",
-    "source": "CarnewsChina. com",
-    "url": "https://han.gl/AlY4E"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "정책",
-    "title": "콩고, 리튬 전략광물 지정…로열티 3배 인상",
-    "source": "mining. com",
-    "url": "https://han.gl/ipk3t"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "산업",
-    "title": "LG에너지솔루션-GM 오하이오 공장, 인력 복귀 지연",
-    "source": "Reuters",
-    "url": "https://han.gl/aWetf"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "독일 BESS 수익, 4월 17,100유로/MW…26% 급등",
-    "source": "ess-news",
-    "url": "https://han.gl/BC6mm"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "정책",
-    "title": "테슬라 FSD, 에스토니아 승인…EU 3개국으로 확대",
-    "source": "teslarati",
-    "url": "https://han.gl/jqOAn"
    }
   ]
  }
