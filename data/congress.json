@@ -343,8 +343,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-02T02:06+00:00",
-"updated": "2026-12-02T11:07+09:00",
+"checked": "2026-12-02T08:57+00:00",
+"updated": "2026-12-02T17:57+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -367,9 +367,9 @@
 "number": "11145",
 "label": "H.R. 11145",
 "chamber": "하원",
-"title": "To provide for the establishment of a U.S.-Kenya Agricultural and Critical Minerals Trade Partnership.",
-"full": "",
-"official": "",
+"title": "Kenya TRACTOR Act",
+"full": "U.S.-Kenya Trade, Research, Agriculture, Commerce, Technology, Opportunities, and Resources Act",
+"official": "To provide for the establishment of a U.S.-Kenya Agricultural and Critical Minerals Trade Partnership.",
 "official_ko": "미국-케냐 농업 및 핵심 광물 무역 파트너십 구축을 제공합니다.",
 "url": "https://www.congress.gov/bill/119th-congress/house-bill/11145",
 "introduced": "2026-11-24",
@@ -395,12 +395,12 @@
 "china": false,
 "summary": "",
 "summary_ko": "",
-"updated": "2026-11-25T09:05:43Z",
+"updated": "2026-12-02T06:23:34Z",
 "issues": [
 "minerals"
 ],
 "dir": "지원 확대",
-"group": "to provide for the establishment of a u s kenya agricultural and critical minerals trade partnership",
+"group": "u s kenya trade research agriculture commerce technology opportunities and resources act",
 "seen": "2026-11-25T18:47+09:00",
 "changed": ""
 },
