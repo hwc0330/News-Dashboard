@@ -1,5 +1,62 @@
 [
  {
+  "id": 11565,
+  "date": "12월 3일 목요일",
+  "posted": "2026-12-03T08:41+09:00",
+  "url": "https://t.me/cjdbj/11565",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "LG엔솔, 혼다 HEV용 각형 배터리 투자 본격화…美 오하이오 3개 라인",
+    "source": "디일렉",
+    "url": "https://han.gl/QWSW9"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "삼성전자 휴머노이드, 배터리팩 2개로 교체 가동",
+    "source": "디일렉",
+    "url": "https://han.gl/Am5Xk"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "SK온·서진시스템, 국내 ESS 컨테이너 외함 1303억원 공급계약",
+    "source": "디일렉",
+    "url": "https://han.gl/3yq4r"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "시장",
+    "title": "BNEF, 올해 배터리 팩 가격 kWh당 117달러…전년比 5% 상승",
+    "source": "InsideEVs",
+    "url": "https://han.gl/WAro9"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "국내생산세액공제, 적자 기업 직접환급 검토",
+    "source": "조선비즈",
+    "url": "https://han.gl/0jaj4"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "내년 1월 EU·영국 배터리 원산지 규정 강화…유럽산 전동화차 82% 관세",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/kmu49"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "시장",
+    "title": "EU 순수전기차, 12개월 누적 등록 첫 휘발유차 추월…260만대 대 250만대",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/PW5yo"
+   }
+  ]
+ },
+ {
   "id": 11561,
   "date": "12월 2일 수요일",
   "posted": "2026-12-02T08:38+09:00",
@@ -4278,42 +4335,6 @@
     "title": "영국, 공유 배터리 보급 정책 검토 착수",
     "source": "ESS News",
     "url": "https://han.gl/b9gaj"
-   }
-  ]
- },
- {
-  "id": 11008,
-  "date": "6월 4일 목요일",
-  "posted": "2026-06-04T08:56+09:00",
-  "url": "https://t.me/cjdbj/11008",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "산업",
-    "title": "중국, 2027년 전고체 배터리 EV 양산 선언",
-    "source": "글로벌이코노믹",
-    "url": "https://han.gl/pKvWR"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "테슬라 중국 5월 도매판매 8.6만대",
-    "source": "cnevpost",
-    "url": "https://han.gl/FgWBk"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "인도, 5월 EV 침투율 전 차종에서 상승",
-    "source": "EVreporter",
-    "url": "https://han.gl/KExES"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "정책",
-    "title": "브라질, BESS 계통 연계 규정 승인",
-    "source": "ess-news",
-    "url": "https://han.gl/VCDiW"
    }
   ]
  }

@@ -48,7 +48,7 @@
 "issue": "amp_45x",
 "before": "셀 $35/kWh · 모듈 $10/kWh",
 "now": "유지 + 금지 외국기업(PFE) 제한 (OBBBA)",
-"pending": "계류 6건: 지원 확대 6"
+"pending": "계류 7건: 지원 확대 7"
 },
 {
 "label": "캘리포니아 무공해차 규정",
@@ -96,11 +96,11 @@
 "bills": "구리·배전 변압기·블랙매스 등 대상 확대, 광물 채굴 비용 포함 법안",
 "korea": "미국 공장 이익의 핵심 축. 대상 확대는 소재·재활용 자회사에 긍정적, PFE 기준 충족 위해 중국 소재·장비 비중 관리 필요",
 "counts": {
-"지원 확대": 6
+"지원 확대": 7
 },
-"pending": 6,
+"pending": 7,
 "laws": [],
-"n": 6
+"n": 7
 },
 {
 "id": "china",
@@ -327,9 +327,9 @@
 "id": "119-hr9640"
 },
 {
-"date": "2026-11-20",
+"date": "2026-12-01",
 "label": "H.R. 973 양원 통과",
-"note": "상원 조치에 관한 메시지가 하원으로 전송되었습니다.",
+"note": "대통령에게 송부",
 "kind": "진행",
 "id": "119-hr973"
 },
@@ -343,8 +343,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-02T08:57+00:00",
-"updated": "2026-12-02T17:57+09:00",
+"checked": "2026-12-03T05:01+00:00",
+"updated": "2026-12-03T14:01+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -361,6 +361,97 @@
 "법률 제정"
 ],
 "bills": [
+{
+"id": "119-hr973",
+"type": "HR",
+"number": "973",
+"label": "H.R. 973",
+"chamber": "하원",
+"title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
+"full": "",
+"official": "To establish consumer standards for lithium-ion batteries.",
+"official_ko": "리튬이온 배터리에 대한 소비자 표준을 확립합니다.",
+"url": "https://www.congress.gov/bill/119th-congress/house-bill/973",
+"introduced": "2025-02-04",
+"latest": "Presented to President.",
+"latest_ko": "대통령에게 송부",
+"latest_date": "2026-12-01",
+"stage": 3,
+"sponsor": {
+"name": "Rep. Torres, Ritchie [D-NY-15]",
+"first": "Ritchie",
+"last": "Torres",
+"party": "D",
+"state": "NY",
+"id": "T000486"
+},
+"cosponsors": {
+"n": 23,
+"R": 6,
+"D": 17
+},
+"policy_area": "Commerce",
+"topics": [
+"배터리·제조",
+"핵심광물"
+],
+"china": false,
+"summary": "This bill requires the Consumer Product Safety Commission to issue a final consumer product safety rule for rechargeable lithium-ion batteries used in micromobility devices, such as electric bikes and electric scooters. Specifically, the rule must require manufacturers and distributors of such products to comply with the applicable safety standards jointly established by the American National Standards Institute, the Standards Council of Canada, and UL Solutions Inc.",
+"summary_ko": "이 법안은 소비자 제품 안전 위원회가 전기 자전거 및 전기 스쿠터와 같은 마이크로모빌리티 장치에 사용되는 충전식 리튬 이온 배터리에 대한 최종 소비자 제품 안전 규칙을 발행하도록 요구합니다. 특히, 이 규칙은 해당 제품의 제조업체 및 유통업체가 미국 표준 협회(American National Standards Institute), 캐나다 표준 위원회(Standards Council of Canada) 및 UL Solutions Inc.가 공동으로 제정한 해당 안전 표준을 준수하도록 요구해야 합니다.",
+"updated": "2026-12-02T09:05:45Z",
+"issues": [
+"minerals",
+"safety"
+],
+"dir": "규제 강화",
+"group": "setting consumer standards for lithium ion batteries act",
+"seen": "",
+"changed": "2026-12-03T14:01+09:00"
+},
+{
+"id": "119-hr11178",
+"type": "HR",
+"number": "11178",
+"label": "H.R. 11178",
+"chamber": "하원",
+"title": "To amend the Internal Revenue Code of 1986 to expand the advanced manufacturing production credit to include transformer components and electrical steel.",
+"full": "",
+"official": "",
+"official_ko": "변압기 부품과 전기강판을 포함하도록 첨단 제조 생산 공제를 확대하기 위해 1986년 내국세입법을 개정합니다.",
+"url": "https://www.congress.gov/bill/119th-congress/house-bill/11178",
+"introduced": "2026-12-01",
+"latest": "Referred to the House Committee on Ways and Means.",
+"latest_ko": "하원 세입위원회 회부",
+"latest_date": "2026-12-01",
+"stage": 0,
+"sponsor": {
+"name": "Rep. Kelly, Mike [R-PA-16]",
+"first": "Mike",
+"last": "Kelly",
+"party": "R",
+"state": "PA",
+"id": "K000376"
+},
+"cosponsors": {
+"n": 1,
+"D": 1
+},
+"policy_area": "",
+"topics": [
+"배터리·제조"
+],
+"china": false,
+"summary": "",
+"summary_ko": "",
+"updated": "2026-12-02T09:06:25Z",
+"issues": [
+"amp_45x"
+],
+"dir": "지원 확대",
+"group": "to amend the internal revenue code of 1986 to expand the advanced manufacturing production credit to include transformer components and electrical steel",
+"seen": "2026-12-03T14:01+09:00",
+"changed": ""
+},
 {
 "id": "119-hr11145",
 "type": "HR",
@@ -403,53 +494,6 @@
 "group": "u s kenya trade research agriculture commerce technology opportunities and resources act",
 "seen": "2026-11-25T18:47+09:00",
 "changed": ""
-},
-{
-"id": "119-hr973",
-"type": "HR",
-"number": "973",
-"label": "H.R. 973",
-"chamber": "하원",
-"title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
-"full": "",
-"official": "To establish consumer standards for lithium-ion batteries.",
-"official_ko": "리튬이온 배터리에 대한 소비자 표준을 확립합니다.",
-"url": "https://www.congress.gov/bill/119th-congress/house-bill/973",
-"introduced": "2025-02-04",
-"latest": "Message on Senate action sent to the House.",
-"latest_ko": "상원 조치에 관한 메시지가 하원으로 전송되었습니다.",
-"latest_date": "2026-11-20",
-"stage": 3,
-"sponsor": {
-"name": "Rep. Torres, Ritchie [D-NY-15]",
-"first": "Ritchie",
-"last": "Torres",
-"party": "D",
-"state": "NY",
-"id": "T000486"
-},
-"cosponsors": {
-"n": 23,
-"R": 6,
-"D": 17
-},
-"policy_area": "Commerce",
-"topics": [
-"배터리·제조",
-"핵심광물"
-],
-"china": false,
-"summary": "This bill requires the Consumer Product Safety Commission to issue a final consumer product safety rule for rechargeable lithium-ion batteries used in micromobility devices, such as electric bikes and electric scooters. Specifically, the rule must require manufacturers and distributors of such products to comply with the applicable safety standards jointly established by the American National Standards Institute, the Standards Council of Canada, and UL Solutions Inc.",
-"summary_ko": "이 법안은 소비자 제품 안전 위원회가 전기 자전거 및 전기 스쿠터와 같은 마이크로모빌리티 장치에 사용되는 충전식 리튬 이온 배터리에 대한 최종 소비자 제품 안전 규칙을 발행하도록 요구합니다. 특히, 이 규칙은 해당 제품의 제조업체 및 유통업체가 미국 표준 협회(American National Standards Institute), 캐나다 표준 위원회(Standards Council of Canada) 및 UL Solutions Inc.가 공동으로 제정한 해당 안전 표준을 준수하도록 요구해야 합니다.",
-"updated": "2026-11-24T06:38:42Z",
-"issues": [
-"minerals",
-"safety"
-],
-"dir": "규제 강화",
-"group": "setting consumer standards for lithium ion batteries act",
-"seen": "",
-"changed": "2026-11-21T21:28+09:00"
 },
 {
 "id": "119-hr9640",
