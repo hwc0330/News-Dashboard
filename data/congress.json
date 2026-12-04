@@ -343,8 +343,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-04T07:22+00:00",
-"updated": "2026-12-04T16:22+09:00",
+"checked": "2026-12-04T23:24+00:00",
+"updated": "2026-12-05T08:24+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -1635,9 +1635,9 @@
 "id": "M001194"
 },
 "cosponsors": {
-"n": 162,
-"D": 68,
-"R": 94
+"n": 166,
+"D": 70,
+"R": 96
 },
 "policy_area": "Foreign Trade and International Finance",
 "topics": [
@@ -1647,7 +1647,7 @@
 "china": true,
 "summary": "This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea. Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.",
 "summary_ko": "이 법안은 중국, 러시아, 이란 또는 북한과 관련된 자동차와 관련 소프트웨어, 차량 연결 시스템 하드웨어 구성요소의 미국 주간 상거래에 대한 수입, 제조, 판매, 재판매 또는 도입을 금지합니다. 상무부 산하 BIS(Bureau of Industry and Security)가 관리하는 현행 규정은 중국이나 러시아의 관할권이나 지시를 받는 사람이 소유, 통제하거나 그 대상이 되는 사람이 설계, 개발, 제조 또는 공급한 차량 연결 시스템 하드웨어 및 해당 소프트웨어와 관련된 거래를 금지합니다.",
-"updated": "2026-12-03T19:52:00Z",
+"updated": "2026-12-04T09:06:15Z",
 "issues": [
 "china"
 ],
