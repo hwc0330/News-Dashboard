@@ -1,5 +1,62 @@
 [
  {
+  "id": 11570,
+  "date": "12월 4일 금요일",
+  "posted": "2026-12-04T08:45+09:00",
+  "url": "https://t.me/cjdbj/11570",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "삼성SDI, 美 스타플러스에서 LFP ESS ’SBB 2.0‘ 첫 출하",
+    "source": "디일렉",
+    "url": "https://han.gl/fUapP"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "파나소닉에너지, 中 EVE에너지 특허소송…LG엔솔 이어 두 번째",
+    "source": "디일렉",
+    "url": "https://han.gl/r95mV"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "세액공제 못 쓰는 적자 배터리사…정부, 현금 지원 검토",
+    "source": "조선비즈",
+    "url": "https://han.gl/bK8Ij"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "정의선, 생산세액공제 혜택 소비자에 환원 방침",
+    "source": "더구루",
+    "url": "https://han.gl/68DZQ"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "정부, 전기차·핵심부품 국내 생산세액공제 신설…배터리 리스제 도입",
+    "source": "디일렉",
+    "url": "https://han.gl/ceNda"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "트럼프, BAAJA 서명…환경심사 2년 목표 법제화",
+    "source": "로이터",
+    "url": "https://han.gl/SAf4a"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "미 하원, 2042년까지 중국산 자동차 금지 법안 표결",
+    "source": "오토모티브월드",
+    "url": "https://han.gl/yzZdP"
+   }
+  ]
+ },
+ {
   "id": 11565,
   "date": "12월 3일 목요일",
   "posted": "2026-12-03T08:41+09:00",
@@ -4292,49 +4349,6 @@
     "title": "중국 EV, 멕시코·캐나다 우회 북미 진출 가속",
     "source": "글로벌이코노믹",
     "url": "https://han.gl/RcODw"
-   }
-  ]
- },
- {
-  "id": 11011,
-  "date": "6월 5일 금요일",
-  "posted": "2026-06-05T09:07+09:00",
-  "url": "https://t.me/cjdbj/11011",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "삼성SDI, 폭스바겐 통합형 셀 공급 추진",
-    "source": "디일렉",
-    "url": "https://han.gl/WbYH0"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기술",
-    "title": "닛산, 황화물계 전고체 배터리 개발 착수",
-    "source": "electrek",
-    "url": "https://han.gl/dg5pd"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "정책",
-    "title": "인도, 리튬·니켈 가공 인센티브 정책 임박",
-    "source": "Reuters",
-    "url": "https://han.gl/LzIeE"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "CATL, 2030년 ESS 매출 비중 50% 목표",
-    "source": "Reuters",
-    "url": "https://han.gl/QB6iz"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "정책",
-    "title": "영국, 공유 배터리 보급 정책 검토 착수",
-    "source": "ESS News",
-    "url": "https://han.gl/b9gaj"
    }
   ]
  }

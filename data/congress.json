@@ -113,11 +113,11 @@
 "bills": "국토안보부 외국 적대국 배터리 조달 금지(하원 통과), 중국 정제 코발트 수입 금지, 중국산 차량·기술 조달 금지",
 "korea": "중국 배터리 배제가 넓어질수록 3사에 반사이익. 단 3사의 중국산 소재·장비 비중이 문제될 수 있어 공급망 점검 필요",
 "counts": {
-"중국 견제": 10
+"중국 견제": 11
 },
-"pending": 10,
+"pending": 11,
 "laws": [],
-"n": 10
+"n": 11
 },
 {
 "id": "minerals",
@@ -343,8 +343,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-03T11:17+00:00",
-"updated": "2026-12-03T20:17+09:00",
+"checked": "2026-12-04T07:22+00:00",
+"updated": "2026-12-04T16:22+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -414,9 +414,9 @@
 "number": "11178",
 "label": "H.R. 11178",
 "chamber": "하원",
-"title": "To amend the Internal Revenue Code of 1986 to expand the advanced manufacturing production credit to include transformer components and electrical steel.",
+"title": "Powering America Act of 2026",
 "full": "",
-"official": "",
+"official": "To amend the Internal Revenue Code of 1986 to expand the advanced manufacturing production credit to include transformer components and electrical steel.",
 "official_ko": "변압기 부품과 전기강판을 포함하도록 첨단 제조 생산 공제를 확대하기 위해 1986년 내국세입법을 개정합니다.",
 "url": "https://www.congress.gov/bill/119th-congress/house-bill/11178",
 "introduced": "2026-12-01",
@@ -443,12 +443,12 @@
 "china": false,
 "summary": "",
 "summary_ko": "",
-"updated": "2026-12-02T09:06:25Z",
+"updated": "2026-12-04T04:53:30Z",
 "issues": [
 "amp_45x"
 ],
 "dir": "지원 확대",
-"group": "to amend the internal revenue code of 1986 to expand the advanced manufacturing production credit to include transformer components and electrical steel",
+"group": "powering america act",
 "seen": "2026-12-03T14:01+09:00",
 "changed": ""
 },
@@ -1608,6 +1608,52 @@
 "dir": "기타",
 "group": "ev charging accessibility act",
 "seen": "",
+"changed": ""
+},
+{
+"id": "119-hr8730",
+"type": "HR",
+"number": "8730",
+"label": "H.R. 8730",
+"chamber": "하원",
+"title": "Connected Vehicle Security Act of 2026",
+"full": "",
+"official": "To prohibit the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of connected vehicles and related software and hardware associated with foreign adversaries.",
+"official_ko": "외국 적과 관련된 연결된 차량과 관련 소프트웨어 및 하드웨어의 미국 내 주간 상업에 대한 수입, 제조, 판매, 재판매 또는 도입을 금지합니다.",
+"url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+"introduced": "2026-05-11",
+"latest": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+"latest_ko": "하원 에너지·상업위원회 등 회부",
+"latest_date": "2026-05-11",
+"stage": 0,
+"sponsor": {
+"name": "Rep. Moolenaar, John R. [R-MI-2]",
+"first": "John",
+"last": "Moolenaar",
+"party": "R",
+"state": "MI",
+"id": "M001194"
+},
+"cosponsors": {
+"n": 162,
+"D": 68,
+"R": 94
+},
+"policy_area": "Foreign Trade and International Finance",
+"topics": [
+"배터리·제조",
+"전기차 일반"
+],
+"china": true,
+"summary": "This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea. Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.",
+"summary_ko": "이 법안은 중국, 러시아, 이란 또는 북한과 관련된 자동차와 관련 소프트웨어, 차량 연결 시스템 하드웨어 구성요소의 미국 주간 상거래에 대한 수입, 제조, 판매, 재판매 또는 도입을 금지합니다. 상무부 산하 BIS(Bureau of Industry and Security)가 관리하는 현행 규정은 중국이나 러시아의 관할권이나 지시를 받는 사람이 소유, 통제하거나 그 대상이 되는 사람이 설계, 개발, 제조 또는 공급한 차량 연결 시스템 하드웨어 및 해당 소프트웨어와 관련된 거래를 금지합니다.",
+"updated": "2026-12-03T19:52:00Z",
+"issues": [
+"china"
+],
+"dir": "중국 견제",
+"group": "connected vehicle security act",
+"seen": "2026-12-04T16:22+09:00",
 "changed": ""
 },
 {
