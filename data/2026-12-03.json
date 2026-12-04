@@ -3031,7 +3031,7 @@
   "region": "US",
   "policy": "",
   "title": "계획된 모든 데이터 센터가 안정적인 인프라 투자는 아닙니다: NextEra 비즈니스 관리자",
-  "original": "Not every planned data center is a reliable infrastructure investment: NextEra business manager",
+  "original": "Not every planned data center is a reliable infrastructure investment",
   "url": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
   "source": "Utility Dive",
   "published": "2026-12-03T22:50+09:00",
@@ -3400,5 +3400,19 @@
   "source": "21세기경제보도",
   "published": "2026-12-03T01:00+09:00",
   "first_seen": "2026-12-04T16:20+09:00"
+ },
+ {
+  "section": "배터리 셀/소재/광물",
+  "tag": "자원",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "\"탄산리튬 가격은 쇼트 커버링과 안정적인 생산에 힘입어 주간 4.7% 급등\"",
+  "original": "\"Lithium Carbonate Prices Surge 4.7% Weekly, Driven by Short Covering and Stable Production\"",
+  "url": "https://news.metal.com/en/newscontent/5LULQHWQ2WE7VNYHPHO7QPEEPVM56GEHDTWBE4I-lithium-carbonate-prices-surge-47-weekly-driven-by-short-covering-and-stable-production",
+  "source": "SMM",
+  "published": "2026-12-03T17:54+09:00",
+  "first_seen": "2026-12-05T01:19+09:00"
  }
 ]
