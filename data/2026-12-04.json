@@ -2821,7 +2821,7 @@
   "region": "",
   "policy": "",
   "title": "Tesla FSD, 중국에 상륙해 Space X와 합병, 아직 공개 진전 없음",
-  "original": "特斯拉FSD在中国落地 与Space X合并暂无公开进展",
+  "original": "特斯拉FSD在中国落地 与SpaceX合并暂无公开进展(含视频)",
   "url": "https://www.caixin.com/2026-12-04/102511915.html",
   "source": "차이신",
   "published": "2026-12-04T01:00+09:00",
@@ -2863,7 +2863,7 @@
   "region": "",
   "policy": "",
   "title": "Tesla FSD, 중국에 상륙해 Space X와 합병, 아직 공개 진전 없음",
-  "original": "特斯拉FSD在中国落地 与Space X合并暂无公开进展",
+  "original": "特斯拉FSD在中国落地 与SpaceX合并暂无公开进展(含视频)",
   "url": "https://companies.caixin.com/2026-12-04/102511918.html",
   "source": "차이신",
   "published": "2026-12-04T01:00+09:00",
@@ -3036,5 +3036,19 @@
   "source": "Utility Dive",
   "published": "2026-12-04T22:32+09:00",
   "first_seen": "2026-12-05T08:23+09:00"
+ },
+ {
+  "section": "기타",
+  "tag": "기타",
+  "impact": "0",
+  "key": false,
+  "region": "US",
+  "policy": "미국",
+  "title": "ICYMI: Heinrich는 Pod Save America 팟캐스트에 대한 개혁을 허용하며 양당의 미국 경제성 및 일자리 법안이 어떻게 더 많은 청정 에너지를 제공하고 데이터 센터에 책임을 물을 수 있는지 자세히 설명한다 – 미국 상원 에너지 및 천연 자원 위원회",
+  "original": "ICYMI: Heinrich Talks Permitting Reform on Pod Save America Podcast, Details How Bipartisan American Affordability and Jobs Act Will Deliver More Clean Energy and Hold Data Centers Accountable – U.S. Senate Committee on Energy and Natural Resourc",
+  "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQSFU4U2xMQm9PN1d5ZzA0OFJvYVpvRnBxMjVOc1pnb0pMX1MzMllYM1pJLU9YLXdTYWpKQjh0cUw4aDNtYkZETl9QSFRZRF84YzNHTGhqdThUaGpaY2wxS1g4MUdQdk83bHVnbUZiWlFzWVpZQW9oMlJuRExkd2o1TUpBYl80TXE4bThxVE9rRkwyS0x2Skk3a0R2TGIydDZ4NkQ0Ujl4X2ZVLXVWS0RIbk11X1VZSTFsMEFXLTBWR015aTU2WEo3YngtVlRuUHcwMC1fclVSbEpTX0dmQzJXaDR3OENzRUhsZldJX1BRV0MtYU5QVGROOEZVMFQ4UVhrQTlWeE1MMEJNOEN5MlNta29ncHo1SkxIR0hDY2ZtLVlneTF2YXd0eUQ4YTRiZ2hyS18wNi1FMDMwY1dfZ0IxclI5aVE2QVJMVV9Ec21BUEw?oc=5",
+  "source": "미 의회",
+  "published": "2026-12-04T06:43+09:00",
+  "first_seen": "2026-12-05T13:39+09:00"
  }
 ]
