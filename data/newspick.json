@@ -1,5 +1,55 @@
 [
  {
+  "id": 11571,
+  "date": "12월 7일 월요일",
+  "posted": "2026-12-07T08:08+09:00",
+  "url": "https://t.me/cjdbj/11571",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "EU, 내년 2월 18일 디지털 배터리 패스포트 의무화…71개 항목 공개",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/sL4ZE"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "중국, 배터리 디지털 ID 규정 의견수렴 마감…내년 1월 시행 목표",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/vAbbo"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "삼성SDI 계약부채 1조원 돌파…선수금 90% 증가",
+    "source": "블로터",
+    "url": "https://han.gl/qu9HY"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "조세특례제한법 통과…배터리업계, 직접환급 도입 요구",
+    "source": "뉴스핌",
+    "url": "https://han.gl/wUd5c"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "기업",
+    "title": "포드, 2028년 중반 독일 쾰른 공장 생산 중단…中 유럽 점유율 13%",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/SWJJ2"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU 집행위, 영·EU 배터리 원산지 규정 완화 제안…EU산 전기차 10% 관세 회피",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/zavYx"
+   }
+  ]
+ },
+ {
   "id": 11570,
   "date": "12월 4일 금요일",
   "posted": "2026-12-04T08:45+09:00",
@@ -4306,49 +4356,6 @@
     "title": "GM, EV로 전력망 판매 기능 추가",
     "source": "Reuters",
     "url": "https://han.gl/mJR6e"
-   }
-  ]
- },
- {
-  "id": 11013,
-  "date": "6월 8일 월요일",
-  "posted": "2026-06-08T08:25+09:00",
-  "url": "https://t.me/cjdbj/11013",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "정책",
-    "title": "LG에너지솔루션, 상호관세 환급 수령 시작",
-    "source": "파이낸셜 뉴스",
-    "url": "https://han.gl/FzU08"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "정책",
-    "title": "인도, 핵심 광물 공급망 자급화 추진",
-    "source": "글로벌 이코노믹",
-    "url": "https://han.gl/yAAgH"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "산업",
-    "title": "중국 패널사, 저마진 탈피 위해 배터리 사업 확대",
-    "source": "Reuters",
-    "url": "https://han.gl/G9SFn"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "테슬라 모델Y, 5월 국내 판매 1위 등극",
-    "source": "연합뉴스",
-    "url": "https://han.gl/xAiFZ"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "중국 EV, 멕시코·캐나다 우회 북미 진출 가속",
-    "source": "글로벌이코노믹",
-    "url": "https://han.gl/RcODw"
    }
   ]
  }
