@@ -2700,5 +2700,33 @@
   "source": "신뤄리튬전지망",
   "published": "2026-12-07T01:00+09:00",
   "first_seen": "2026-12-08T08:48+09:00"
+ },
+ {
+  "section": "기타",
+  "tag": "기타",
+  "impact": "+",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "중국산 휴머노이드 로봇 병사, 에어쇼 차이나에서 데뷔",
+  "original": "Chinese-made humanoid robot soldiers make debut at Airshow China",
+  "url": "https://english.news.cn/20261207/1377d0d69e6c4b3580a25d9e1143e674/c.html",
+  "source": "신화통신",
+  "published": "2026-12-07T01:00+09:00",
+  "first_seen": "2026-12-08T13:34+09:00"
+ },
+ {
+  "section": "EV/ESS",
+  "tag": "산업",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "테슬라 상하이공장, 자동차 생산량 500만대 돌파",
+  "original": "Tesla Shanghai factory hits 5-mln car output mark",
+  "url": "https://english.news.cn/20261207/9bfd3f86f4b347b3aee1c33902ed7198/c.html",
+  "source": "신화통신",
+  "published": "2026-12-07T01:00+09:00",
+  "first_seen": "2026-12-08T13:34+09:00"
  }
 ]
