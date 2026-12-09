@@ -1,5 +1,69 @@
 [
  {
+  "id": 11585,
+  "date": "12월 9일 수요일",
+  "posted": "2026-12-09T08:25+09:00",
+  "url": "https://t.me/cjdbj/11585",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "EU, 역외 9개국 핵심광물 19개 사업 지정…캐나다 8곳",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/MmSij"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "자원",
+    "title": "앨버말, 호주 켐퍼턴 리튬 정제소 재가동 포기",
+    "source": "mining.com",
+    "url": "https://han.gl/pLQjd"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "EU, 한국산 배터리 인정 절충안…9일 회원국 공동입장",
+    "source": "매일일보",
+    "url": "https://han.gl/AcAKf"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "배터리협회장, 국산 소재 쓰면 추가 보조금 주자 제안",
+    "source": "디일렉",
+    "url": "https://han.gl/MHB6e"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "LG엔솔 46시리즈, 中 체리차용 팩 첫 출하…이랜텍 조립",
+    "source": "디일렉",
+    "url": "https://han.gl/AI0Tw"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "르노, EU 메이드 인 유럽 인증에 반발…佛 장관 회동 요청",
+    "source": "더구루",
+    "url": "https://han.gl/Rfwme"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "생산세액공제 보완 요구…적자 기업 현금 환급 쟁점",
+    "source": "한국경제",
+    "url": "https://han.gl/lVcrx"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "기업",
+    "title": "BYD, 브라질 미나스제라이스에 20억달러 배터리 밸류체인 추진",
+    "source": "electrive",
+    "url": "https://han.gl/UrHif"
+   }
+  ]
+ },
+ {
   "id": 11577,
   "date": "12월 8일 화요일",
   "posted": "2026-12-08T07:57+09:00",
@@ -4327,56 +4391,6 @@
     "title": "중국 1Q26 ESS 신규 10.5GW/27.1GWh",
     "source": "ess news",
     "url": "https://han.gl/yaRRU"
-   }
-  ]
- },
- {
-  "id": 11022,
-  "date": "6월 11일 목요일",
-  "posted": "2026-06-11T09:16+09:00",
-  "url": "https://t.me/cjdbj/11022",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "정책",
-    "title": "EU, 15억 유로 배터리 부스터 시설 출범",
-    "source": "electrive",
-    "url": "https://han.gl/4dJJ5"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "산업",
-    "title": "1~4월 글로벌 음극재 적재량 14.9% 증가",
-    "source": "연합뉴스",
-    "url": "https://han.gl/cGZ8i"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "GM, 나트륨이온 배터리 독자 양산 추진",
-    "source": "글로벌이코노믹",
-    "url": "https://han.gl/uDa20"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "피노, C&P신소재 최대주주 등극…LFP 사업 주도",
-    "source": "뉴시스",
-    "url": "https://han.gl/F5dBI"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "BYD, 남유럽서 2번째 공장 인수 추진",
-    "source": "Reuters",
-    "url": "https://han.gl/zZoXY"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "정책",
-    "title": "美 국방부, CATL·BYD 등 中 군사기업 지정",
-    "source": "ess news",
-    "url": "https://han.gl/qYgma"
    }
   ]
  }
