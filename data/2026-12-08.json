@@ -3003,7 +3003,7 @@
   "region": "US",
   "policy": "",
   "title": "새로운 BAAJA 개혁으로 해방된 태양광 발전의 250기가와트(기가와트)",
-  "original": "250 Gigawatts — That’s Gigawatts — Of Solar Power Unleashed By New BAAJA Reforms",
+  "original": "250 Gigawatts — That’s Gigawatts — Of Solar Power Unleashed As New BAAJA Reforms Approach",
   "url": "https://cleantechnica.com/2026/12/08/solar-power-capacity-doubles-us-baaja-seia-report/",
   "source": "CleanTechnica",
   "published": "2026-12-08T22:18+09:00",
@@ -3736,5 +3736,19 @@
   "source": "신뤄리튬전지망",
   "published": "2026-12-08T01:00+09:00",
   "first_seen": "2026-12-09T14:32+09:00"
+ },
+ {
+  "section": "기타",
+  "tag": "기타",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "미국의 정밀검사 허용으로 광산 자금조달 위험 완화",
+  "original": "US permitting overhaul eases mine financing risks",
+  "url": "https://www.mining.com/us-permitting-overhaul-eases-mine-financing-risks/",
+  "source": "MINING.COM",
+  "published": "2026-12-08T20:21+09:00",
+  "first_seen": "2026-12-10T04:26+09:00"
  }
 ]
