@@ -1,5 +1,69 @@
 [
  {
+  "id": 11595,
+  "date": "12월 10일 목요일",
+  "posted": "2026-12-10T08:00+09:00",
+  "url": "https://t.me/cjdbj/11595",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "EU, 단일조달 50% 넘으면 개입…리튬 배터리 2순위",
+    "source": "POLITICO",
+    "url": "https://han.gl/YifFu"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "LG엔솔, 사이버 공격 87시간 만에 전 생산시설 재가동…15개 사업장 복구",
+    "source": "디일렉",
+    "url": "https://han.gl/y3ug7"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "EU, 블랙매스 비OECD 수출 전면 금지…OECD 수출은 사전 동의 의무",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/autC6"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "자원",
+    "title": "EU, 역외 전략 원자재 프로젝트 19개 추가 지정…12개가 배터리 관련",
+    "source": "electrive",
+    "url": "https://han.gl/hreap"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU, 킬스위치 레디EU 추진…리튬 배터리도 확대 대상",
+    "source": "아시아경제",
+    "url": "https://han.gl/03ouL"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU 산업가속화법, 한국·일본산 차 부품도 유럽산 인정 잠정 합의",
+    "source": "더구루",
+    "url": "https://han.gl/mLwH8"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU, 희토류·반도체 탈중국 전략 발표…일본·영국과 공동 조달 검토",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/mUB5o"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "기업",
+    "title": "테슬라 4680 배터리 총괄 VP 퇴사…텍사스 연 40GWh 생산능력",
+    "source": "더구루",
+    "url": "https://han.gl/IIT08"
+   }
+  ]
+ },
+ {
   "id": 11585,
   "date": "12월 9일 수요일",
   "posted": "2026-12-09T08:25+09:00",
@@ -4355,42 +4419,6 @@
     "title": "선그로우, 누빈에 1.32GWh BESS 공급",
     "source": "ESS News",
     "url": "https://han.gl/5hLVA"
-   }
-  ]
- },
- {
-  "id": 11031,
-  "date": "6월 16일 화요일",
-  "posted": "2026-06-16T08:46+09:00",
-  "url": "https://t.me/cjdbj/11031",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "정책",
-    "title": "G7, 미국 핵심광물 가격지지 구상에 이견",
-    "source": "Reuters",
-    "url": "https://han.gl/ex237"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "산업",
-    "title": "CATL \"전고체 대중화 2030년 이후\"",
-    "source": "electrive",
-    "url": "https://han.gl/vB5XD"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "테슬라 사이버캡, 스펙 공개",
-    "source": "Teslarati",
-    "url": "https://han.gl/8ElqG"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "중국 1Q26 ESS 신규 10.5GW/27.1GWh",
-    "source": "ess news",
-    "url": "https://han.gl/yaRRU"
    }
   ]
  }
