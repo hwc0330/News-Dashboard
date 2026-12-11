@@ -131,12 +131,14 @@
 "korea": "비중국 원료 조달 선택지가 늘어 긍정적. 미국 내 광물·정련 투자 지원이 생기면 소재사 합작 기회",
 "counts": {
 "중국 견제": 5,
-"규제 강화": 3,
+"규제 강화": 2,
 "지원 확대": 41,
 "기타": 1
 },
-"pending": 50,
-"laws": [],
+"pending": 49,
+"laws": [
+"H.R. 973"
+],
 "n": 50
 },
 {
@@ -225,11 +227,13 @@
 "korea": "안전 기준은 인증 비용 요인, 재활용 지원은 재활용 합작사에 기회",
 "counts": {
 "규제 완화": 1,
-"규제 강화": 4,
+"규제 강화": 3,
 "지원 확대": 9
 },
-"pending": 14,
-"laws": [],
+"pending": 13,
+"laws": [
+"H.R. 973"
+],
 "n": 14
 },
 {
@@ -327,11 +331,18 @@
 "id": "119-hr9640"
 },
 {
-"date": "2026-12-01",
-"label": "H.R. 973 양원 통과",
-"note": "대통령에게 송부",
-"kind": "진행",
+"date": "2026-12-09",
+"label": "H.R. 973 법률 제정",
+"note": "리튬이온 배터리에 대한 소비자 표준을 확립합니다.",
+"kind": "법률",
 "id": "119-hr973"
+},
+{
+"date": "2026-12-09",
+"label": "H.R. 8730 한 원 통과",
+"note": "The title of the measure was amended. Agreed to without objection.",
+"kind": "진행",
+"id": "119-hr8730"
 },
 {
 "date": "2027-01-03",
@@ -343,8 +354,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-10T08:33+00:00",
-"updated": "2026-12-10T17:33+09:00",
+"checked": "2026-12-11T02:01+00:00",
+"updated": "2026-12-11T11:01+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -362,6 +373,51 @@
 ],
 "bills": [
 {
+"id": "119-s5587",
+"type": "S",
+"number": "5587",
+"label": "S. 5587",
+"chamber": "상원",
+"title": "National Critical Minerals Council Act",
+"full": "",
+"official": "A bill to establish a National Critical Minerals Council within the Executive Office of the President to develop and coordinate the implementation of a national critical mineral and material strategy for the United States.",
+"official_ko": "미국을 위한 국가 핵심 광물 및 재료 전략의 구현을 개발하고 조정하기 위해 대통령 행정부 내에 국가 핵심 광물 위원회를 설립하는 법안입니다.",
+"url": "https://www.congress.gov/bill/119th-congress/senate-bill/5587",
+"introduced": "2026-09-29",
+"latest": "Committee on Energy and Natural Resources. Hearings held.",
+"latest_ko": "청문회 개최",
+"latest_date": "2026-12-09",
+"stage": 0,
+"sponsor": {
+"name": "Sen. Hickenlooper, John W. [D-CO]",
+"first": "John",
+"last": "Hickenlooper",
+"party": "D",
+"state": "CO",
+"id": "H000273"
+},
+"cosponsors": {
+"n": 4,
+"R": 3,
+"D": 1
+},
+"policy_area": "Energy",
+"topics": [
+"핵심광물"
+],
+"china": false,
+"summary": "",
+"summary_ko": "",
+"updated": "2026-12-10T12:03:26Z",
+"issues": [
+"minerals"
+],
+"dir": "지원 확대",
+"group": "national critical minerals council act",
+"seen": "",
+"changed": "2026-12-11T11:01+09:00"
+},
+{
 "id": "119-hr973",
 "type": "HR",
 "number": "973",
@@ -373,10 +429,10 @@
 "official_ko": "리튬이온 배터리에 대한 소비자 표준을 확립합니다.",
 "url": "https://www.congress.gov/bill/119th-congress/house-bill/973",
 "introduced": "2025-02-04",
-"latest": "Presented to President.",
-"latest_ko": "대통령에게 송부",
-"latest_date": "2026-12-01",
-"stage": 3,
+"latest": "Signed by President.",
+"latest_ko": "대통령 서명",
+"latest_date": "2026-12-09",
+"stage": 4,
 "sponsor": {
 "name": "Rep. Torres, Ritchie [D-NY-15]",
 "first": "Ritchie",
@@ -398,7 +454,7 @@
 "china": false,
 "summary": "This bill requires the Consumer Product Safety Commission to issue a final consumer product safety rule for rechargeable lithium-ion batteries used in micromobility devices, such as electric bikes and electric scooters. Specifically, the rule must require manufacturers and distributors of such products to comply with the applicable safety standards jointly established by the American National Standards Institute, the Standards Council of Canada, and UL Solutions Inc.",
 "summary_ko": "이 법안은 소비자 제품 안전 위원회가 전기 자전거 및 전기 스쿠터와 같은 마이크로모빌리티 장치에 사용되는 충전식 리튬 이온 배터리에 대한 최종 소비자 제품 안전 규칙을 발행하도록 요구합니다. 특히, 이 규칙은 해당 제품의 제조업체 및 유통업체가 미국 표준 협회(American National Standards Institute), 캐나다 표준 위원회(Standards Council of Canada) 및 UL Solutions Inc.가 공동으로 제정한 해당 안전 표준을 준수하도록 요구해야 합니다.",
-"updated": "2026-12-02T09:05:45Z",
+"updated": "2026-12-10T15:07:07Z",
 "issues": [
 "minerals",
 "safety"
@@ -406,7 +462,53 @@
 "dir": "규제 강화",
 "group": "setting consumer standards for lithium ion batteries act",
 "seen": "",
-"changed": "2026-12-03T14:01+09:00"
+"changed": "2026-12-11T11:01+09:00"
+},
+{
+"id": "119-hr8730",
+"type": "HR",
+"number": "8730",
+"label": "H.R. 8730",
+"chamber": "하원",
+"title": "Connected Vehicle Security Act of 2026",
+"full": "",
+"official": "To prohibit the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of connected vehicles and related software and hardware associated with foreign adversaries.",
+"official_ko": "외국 적과 관련된 연결된 차량과 관련 소프트웨어 및 하드웨어의 미국 내 주간 상업에 대한 수입, 제조, 판매, 재판매 또는 도입을 금지합니다.",
+"url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+"introduced": "2026-05-11",
+"latest": "The title of the measure was amended. Agreed to without objection.",
+"latest_ko": "",
+"latest_date": "2026-12-09",
+"stage": 2,
+"sponsor": {
+"name": "Rep. Moolenaar, John R. [R-MI-2]",
+"first": "John",
+"last": "Moolenaar",
+"party": "R",
+"state": "MI",
+"id": "M001194"
+},
+"cosponsors": {
+"n": 176,
+"D": 72,
+"R": 104
+},
+"policy_area": "Foreign Trade and International Finance",
+"topics": [
+"배터리·제조",
+"전기차 일반"
+],
+"china": true,
+"summary": "This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea. Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.",
+"summary_ko": "이 법안은 중국, 러시아, 이란 또는 북한과 관련된 자동차와 관련 소프트웨어, 차량 연결 시스템 하드웨어 구성요소의 미국 주간 상거래에 대한 수입, 제조, 판매, 재판매 또는 도입을 금지합니다. 상무부 산하 BIS(Bureau of Industry and Security)가 관리하는 현행 규정은 중국이나 러시아의 관할권이나 지시를 받는 사람이 소유, 통제하거나 그 대상이 되는 사람이 설계, 개발, 제조 또는 공급한 차량 연결 시스템 하드웨어 및 해당 소프트웨어와 관련된 거래를 금지합니다.",
+"updated": "2026-12-10T09:06:49Z",
+"issues": [
+"china"
+],
+"dir": "중국 견제",
+"group": "connected vehicle security act",
+"seen": "2026-12-04T16:22+09:00",
+"changed": "2026-12-11T11:01+09:00"
 },
 {
 "id": "119-hr11178",
@@ -803,51 +905,6 @@
 ],
 "dir": "규제 강화",
 "group": "battery safety placarding act",
-"seen": "",
-"changed": ""
-},
-{
-"id": "119-s5587",
-"type": "S",
-"number": "5587",
-"label": "S. 5587",
-"chamber": "상원",
-"title": "National Critical Minerals Council Act",
-"full": "",
-"official": "A bill to establish a National Critical Minerals Council within the Executive Office of the President to develop and coordinate the implementation of a national critical mineral and material strategy for the United States.",
-"official_ko": "미국을 위한 국가 핵심 광물 및 재료 전략의 구현을 개발하고 조정하기 위해 대통령 행정부 내에 국가 핵심 광물 위원회를 설립하는 법안입니다.",
-"url": "https://www.congress.gov/bill/119th-congress/senate-bill/5587",
-"introduced": "2026-09-29",
-"latest": "Read twice and referred to the Committee on Energy and Natural Resources.",
-"latest_ko": "상원 에너지·천연자원위원회 회부",
-"latest_date": "2026-09-29",
-"stage": 0,
-"sponsor": {
-"name": "Sen. Hickenlooper, John W. [D-CO]",
-"first": "John",
-"last": "Hickenlooper",
-"party": "D",
-"state": "CO",
-"id": "H000273"
-},
-"cosponsors": {
-"n": 4,
-"R": 3,
-"D": 1
-},
-"policy_area": "Energy",
-"topics": [
-"핵심광물"
-],
-"china": false,
-"summary": "",
-"summary_ko": "",
-"updated": "2026-10-20T22:49:19Z",
-"issues": [
-"minerals"
-],
-"dir": "지원 확대",
-"group": "national critical minerals council act",
 "seen": "",
 "changed": ""
 },
@@ -1608,52 +1665,6 @@
 "dir": "기타",
 "group": "ev charging accessibility act",
 "seen": "",
-"changed": ""
-},
-{
-"id": "119-hr8730",
-"type": "HR",
-"number": "8730",
-"label": "H.R. 8730",
-"chamber": "하원",
-"title": "Connected Vehicle Security Act of 2026",
-"full": "",
-"official": "To prohibit the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of connected vehicles and related software and hardware associated with foreign adversaries.",
-"official_ko": "외국 적과 관련된 연결된 차량과 관련 소프트웨어 및 하드웨어의 미국 내 주간 상업에 대한 수입, 제조, 판매, 재판매 또는 도입을 금지합니다.",
-"url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
-"introduced": "2026-05-11",
-"latest": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-"latest_ko": "하원 에너지·상업위원회 등 회부",
-"latest_date": "2026-05-11",
-"stage": 0,
-"sponsor": {
-"name": "Rep. Moolenaar, John R. [R-MI-2]",
-"first": "John",
-"last": "Moolenaar",
-"party": "R",
-"state": "MI",
-"id": "M001194"
-},
-"cosponsors": {
-"n": 175,
-"D": 72,
-"R": 103
-},
-"policy_area": "Foreign Trade and International Finance",
-"topics": [
-"배터리·제조",
-"전기차 일반"
-],
-"china": true,
-"summary": "This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea. Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.",
-"summary_ko": "이 법안은 중국, 러시아, 이란 또는 북한과 관련된 자동차와 관련 소프트웨어, 차량 연결 시스템 하드웨어 구성요소의 미국 주간 상거래에 대한 수입, 제조, 판매, 재판매 또는 도입을 금지합니다. 상무부 산하 BIS(Bureau of Industry and Security)가 관리하는 현행 규정은 중국이나 러시아의 관할권이나 지시를 받는 사람이 소유, 통제하거나 그 대상이 되는 사람이 설계, 개발, 제조 또는 공급한 차량 연결 시스템 하드웨어 및 해당 소프트웨어와 관련된 거래를 금지합니다.",
-"updated": "2026-12-09T09:06:04Z",
-"issues": [
-"china"
-],
-"dir": "중국 견제",
-"group": "connected vehicle security act",
-"seen": "2026-12-04T16:22+09:00",
 "changed": ""
 },
 {
@@ -2669,7 +2680,7 @@
 "china": false,
 "summary": "This bill requires the Consumer Product Safety Commission to issue a final consumer product safety rule for rechargeable lithium-ion batteries used in micromobility devices, such as electric bikes and electric scooters. Specifically, the rule must require manufacturers and distributors of such products to comply with the applicable safety standards jointly established by the American National Standards Institute, the Standards Council of Canada, and UL Solutions Inc.",
 "summary_ko": "이 법안은 소비자 제품 안전 위원회가 전기 자전거 및 전기 스쿠터와 같은 마이크로모빌리티 장치에 사용되는 충전식 리튬 이온 배터리에 대한 최종 소비자 제품 안전 규칙을 발행하도록 요구합니다. 특히, 이 규칙은 해당 제품의 제조업체 및 유통업체가 미국 표준 협회(American National Standards Institute), 캐나다 표준 위원회(Standards Council of Canada) 및 UL Solutions Inc.가 공동으로 제정한 해당 안전 표준을 준수하도록 요구해야 합니다.",
-"updated": "2026-09-08T18:03:40Z",
+"updated": "2026-12-10T17:52:23Z",
 "issues": [
 "minerals",
 "safety"
@@ -3654,7 +3665,7 @@
 "china": false,
 "summary": "",
 "summary_ko": "",
-"updated": "2025-04-03T11:42:54Z",
+"updated": "2026-12-10T19:41:28Z",
 "issues": [
 "other"
 ],
