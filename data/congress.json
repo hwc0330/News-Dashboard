@@ -354,8 +354,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-11T18:01+00:00",
-"updated": "2026-12-12T03:01+09:00",
+"checked": "2026-12-12T09:26+00:00",
+"updated": "2026-12-12T18:26+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -500,7 +500,7 @@
 "china": false,
 "summary": "This bill requires the Consumer Product Safety Commission to issue a final consumer product safety rule for rechargeable lithium-ion batteries used in micromobility devices, such as electric bikes and electric scooters. Specifically, the rule must require manufacturers and distributors of such products to comply with the applicable safety standards jointly established by the American National Standards Institute, the Standards Council of Canada, and UL Solutions Inc.",
 "summary_ko": "이 법안은 소비자 제품 안전 위원회가 전기 자전거 및 전기 스쿠터와 같은 마이크로모빌리티 장치에 사용되는 충전식 리튬 이온 배터리에 대한 최종 소비자 제품 안전 규칙을 발행하도록 요구합니다. 특히, 이 규칙은 해당 제품의 제조업체 및 유통업체가 미국 표준 협회(American National Standards Institute), 캐나다 표준 위원회(Standards Council of Canada) 및 UL Solutions Inc.가 공동으로 제정한 해당 안전 표준을 준수하도록 요구해야 합니다.",
-"updated": "2026-12-11T14:05:39Z",
+"updated": "2026-12-11T19:39:14Z",
 "law": "Public Law 119-156",
 "issues": [
 "minerals",
@@ -2681,7 +2681,7 @@
 "china": false,
 "summary": "This bill requires the Consumer Product Safety Commission to issue a final consumer product safety rule for rechargeable lithium-ion batteries used in micromobility devices, such as electric bikes and electric scooters. Specifically, the rule must require manufacturers and distributors of such products to comply with the applicable safety standards jointly established by the American National Standards Institute, the Standards Council of Canada, and UL Solutions Inc.",
 "summary_ko": "이 법안은 소비자 제품 안전 위원회가 전기 자전거 및 전기 스쿠터와 같은 마이크로모빌리티 장치에 사용되는 충전식 리튬 이온 배터리에 대한 최종 소비자 제품 안전 규칙을 발행하도록 요구합니다. 특히, 이 규칙은 해당 제품의 제조업체 및 유통업체가 미국 표준 협회(American National Standards Institute), 캐나다 표준 위원회(Standards Council of Canada) 및 UL Solutions Inc.가 공동으로 제정한 해당 안전 표준을 준수하도록 요구해야 합니다.",
-"updated": "2026-12-10T17:52:23Z",
+"updated": "2026-12-11T19:39:13Z",
 "issues": [
 "minerals",
 "safety"

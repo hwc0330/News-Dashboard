@@ -1561,7 +1561,7 @@
   "region": "US",
   "policy": "",
   "title": "FERC는 새로운 전송 전력을 조정하지만 인력 제한으로 인해 문제가 발생할 수 있음",
-  "original": "FERC to flex new transmission powers, but staffing limits could pose challenge",
+  "original": "FERC to flex new transmission powers, but staffing could pose challenge",
   "url": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
   "source": "Utility Dive",
   "published": "2026-12-11T22:44+09:00",
@@ -1687,7 +1687,7 @@
   "region": "US",
   "policy": "",
   "title": "토요타와 테슬라는 호주의 마지막 비중국 브랜드가 될 것이다",
-  "original": "Toyota and Tesla Will Be Australia’s Last Non-Chinese Brands",
+  "original": "Toyota and Tesla Will Be Australia's Last Non-Chinese Brands",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1NST2ZCNUM1QTQzbDN1SWtNVmpadFJZaHNadjc5V3VVU2U4MHJwVlNDWmNtZFphaDJWay1kVWVCOTktQi1HcFh2c0gzZ0NEdWwxUUtISWFCNGw4eHhwaVhWbkNWcloya3FJOTdQa3JlT2twQkhWUWFwa0htX0RYU3M0SEVnX0hTb1NwbUR3UVBFTE0?oc=5",
   "source": "Autoblog",
   "published": "2026-12-11T21:45+09:00",
@@ -2854,5 +2854,19 @@
   "source": "신뤄리튬전지망",
   "published": "2026-12-11T01:00+09:00",
   "first_seen": "2026-12-12T02:59+09:00"
+ },
+ {
+  "section": "기타",
+  "tag": "기타",
+  "impact": "0",
+  "key": false,
+  "region": "US",
+  "policy": "",
+  "title": "텍사스에 계획된 대부분의 데이터 센터에는 '계약을 맺은 최종 사용 고객이 없다'",
+  "original": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+  "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+  "source": "Utility Dive",
+  "published": "2026-12-11T23:07+09:00",
+  "first_seen": "2026-12-12T18:25+09:00"
  }
 ]
