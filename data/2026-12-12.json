@@ -1412,5 +1412,19 @@
   "source": "전기신문",
   "published": "2026-12-12T14:58+09:00",
   "first_seen": "2026-12-13T10:27+09:00"
+ },
+ {
+  "section": "기타",
+  "tag": "기타",
+  "impact": "0",
+  "key": false,
+  "region": "US",
+  "policy": "",
+  "title": "Boring Company는 UNLV가 거절한 후 터널을 완성했다",
+  "original": "The Boring Company finishes the tunnel UNLV once said no to",
+  "url": "https://www.teslarati.com/the-boring-company-finishes-the-tunnel-unlv-once-said-no-to/",
+  "source": "Teslarati",
+  "published": "2026-12-12T23:48+09:00",
+  "first_seen": "2026-12-13T23:57+09:00"
  }
 ]
