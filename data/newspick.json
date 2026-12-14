@@ -1,5 +1,48 @@
 [
  {
+  "id": 11603,
+  "date": "12월 14일 월요일",
+  "posted": "2026-12-14T08:08+09:00",
+  "url": "https://t.me/cjdbj/11603",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "자원",
+    "title": "아르헨티나 리튬 생산 12만톤…수출 중국 81%, 한국은 6.2%",
+    "source": "더구루",
+    "url": "https://han.gl/7gzq0"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "헝가리 데브레첸 400kV 변전소 준공…에코프로비엠·CATL 전력 확충",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/uZbQP"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "시장",
+    "title": "캐나다 11월 EV 보조금 신청 1만4486건…테슬라 첫 1위",
+    "source": "Drive Tesla Canada",
+    "url": "https://han.gl/w3jnw"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "미 상무부 232조 배터리 조사…ESS·양극재까지 대상",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/zgImZ"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU 에너지장관, 전력망 요금 개정안서 ESS 이중과금 방지 강화",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/LGVnz"
+   }
+  ]
+ },
+ {
   "id": 11595,
   "date": "12월 10일 목요일",
   "posted": "2026-12-10T08:00+09:00",
@@ -4376,49 +4419,6 @@
     "title": "릴라이언스, 배터리 120GWh·삼성물산 4.6조 계약",
     "source": "글로벌이코노믹",
     "url": "https://han.gl/2gAE9"
-   }
-  ]
- },
- {
-  "id": 11036,
-  "date": "6월 18일 목요일",
-  "posted": "2026-06-18T07:58+09:00",
-  "url": "https://t.me/cjdbj/11036",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "산업",
-    "title": "작년 양극재 LFP 비중 72%로 확대",
-    "source": "연합뉴스",
-    "url": "https://han.gl/NSxol"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "SK온, 현대차 美 메타플랜트 단독 공급",
-    "source": "디일렉",
-    "url": "https://han.gl/cYYlU"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "BNEF 26년 EV 판매 11% 상승 전망",
-    "source": "electrive",
-    "url": "https://han.gl/kSdPQ"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "배터리 LCOE, 가스발전 첫 추월",
-    "source": "글로벌이코노믹",
-    "url": "https://han.gl/lao7U"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "선그로우, 누빈에 1.32GWh BESS 공급",
-    "source": "ESS News",
-    "url": "https://han.gl/5hLVA"
    }
   ]
  }
