@@ -1,5 +1,48 @@
 [
  {
+  "id": 11605,
+  "date": "12월 15일 화요일",
+  "posted": "2026-12-15T08:16+09:00",
+  "url": "https://t.me/cjdbj/11605",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "미 상무부, 배터리·ESS 수입 232조 조사",
+    "source": "ESS News",
+    "url": "https://han.gl/jgpJf"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "삼성SDI 헝가리 제3생산동 2028년 가동…",
+    "source": "더투데이",
+    "url": "https://han.gl/pyEF6"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "엘앤에프, 인도 투자청과 NCM·LFP 양극재 협력 논의",
+    "source": "더구루",
+    "url": "https://han.gl/nd4qc"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "중국, GM 소환…미 중국산 차 판매 금지 법안 지지에 반발",
+    "source": "insideEVs",
+    "url": "https://han.gl/UwvM9"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "현대차·기아, 내년부터 국내 EV 생산 세액공제 혜택 가격 인하에 반영",
+    "source": "Electrek",
+    "url": "https://han.gl/TQXHy"
+   }
+  ]
+ },
+ {
   "id": 11603,
   "date": "12월 14일 월요일",
   "posted": "2026-12-14T08:08+09:00",
@@ -4376,49 +4419,6 @@
     "title": "CATL, 세계 첫 검증 나트륨 ESS 공개",
     "source": "cnevpost",
     "url": "https://han.gl/Z3Erm"
-   }
-  ]
- },
- {
-  "id": 11041,
-  "date": "6월 22일 월요일",
-  "posted": "2026-06-22T08:42+09:00",
-  "url": "https://t.me/cjdbj/11041",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "LG엔솔, 북미 ESS 배터리 생산 확대",
-    "source": "더구루",
-    "url": "https://han.gl/OEIAt"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "엘앤에프, 국내 첫 LFP 양극재 공장 가동 임박",
-    "source": "매일신문",
-    "url": "https://han.gl/ndQlM"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "정책",
-    "title": "EU, 中 플러그인 하이브리드차 상계관세 추진",
-    "source": "reuters",
-    "url": "https://han.gl/yWbTe"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "중국 ESS, 글로벌 수주 폭주…25GWh+ 확보",
-    "source": "글로벌이코노믹",
-    "url": "https://han.gl/jclix"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "릴라이언스, 배터리 120GWh·삼성물산 4.6조 계약",
-    "source": "글로벌이코노믹",
-    "url": "https://han.gl/2gAE9"
    }
   ]
  }
