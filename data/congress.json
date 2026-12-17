@@ -354,8 +354,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-17T13:53+00:00",
-"updated": "2026-12-17T22:53+09:00",
+"checked": "2026-12-17T22:43+00:00",
+"updated": "2026-12-18T07:43+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -409,7 +409,7 @@
 "china": true,
 "summary": "This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea. Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.",
 "summary_ko": "이 법안은 중국, 러시아, 이란 또는 북한과 관련된 자동차와 관련 소프트웨어, 차량 연결 시스템 하드웨어 구성요소의 미국 주간 상거래에 대한 수입, 제조, 판매, 재판매 또는 도입을 금지합니다. 상무부 산하 BIS(Bureau of Industry and Security)가 관리하는 현행 규정은 중국이나 러시아의 관할권이나 지시를 받는 사람이 소유, 통제하거나 그 대상이 되는 사람이 설계, 개발, 제조 또는 공급한 차량 연결 시스템 하드웨어 및 해당 소프트웨어와 관련된 거래를 금지합니다.",
-"updated": "2026-12-17T12:29:58Z",
+"updated": "2026-12-17T19:48:19Z",
 "issues": [
 "china"
 ],
@@ -669,14 +669,14 @@
 "n": 1,
 "D": 1
 },
-"policy_area": "",
+"policy_area": "Taxation",
 "topics": [
 "배터리·제조"
 ],
 "china": false,
 "summary": "",
 "summary_ko": "",
-"updated": "2026-12-04T04:53:30Z",
+"updated": "2026-12-17T16:11:21Z",
 "issues": [
 "amp_45x"
 ],
@@ -2278,7 +2278,7 @@
 "china": false,
 "summary": "This bill requires the Department of Energy (DOE) to secure the supply of critical energy resources that are essential to the energy security of the United States. A critical energy resource means an energy resource (1) that is essential to the energy sector and energy systems of the United States, and (2) the supply chain of which is vulnerable to disruption. As part of its duties, DOE must conduct ongoing assessments of energy resource criticality, the U.S.",
 "summary_ko": "이 법안은 에너지부(DOE)가 미국의 에너지 안보에 필수적인 중요한 에너지 자원의 공급을 확보하도록 요구합니다. 핵심 에너지 자원이란 (1) 미국의 에너지 부문 및 에너지 시스템에 필수적이며 (2) 공급망이 중단되기 쉬운 에너지 자원을 의미합니다. 임무의 일환으로 DOE는 미국의 에너지 자원 중요성에 대한 지속적인 평가를 수행해야 합니다.",
-"updated": "2026-09-08T18:09:59Z",
+"updated": "2026-12-17T18:25:24Z",
 "issues": [
 "minerals"
 ],
@@ -3486,7 +3486,7 @@
 "china": false,
 "summary": "",
 "summary_ko": "",
-"updated": "2026-09-19T23:22:59Z",
+"updated": "2026-12-17T17:27:25Z",
 "issues": [
 "minerals"
 ],
