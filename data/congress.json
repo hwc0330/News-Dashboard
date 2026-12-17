@@ -113,11 +113,11 @@
 "bills": "국토안보부 외국 적대국 배터리 조달 금지(하원 통과), 중국 정제 코발트 수입 금지, 중국산 차량·기술 조달 금지",
 "korea": "중국 배터리 배제가 넓어질수록 3사에 반사이익. 단 3사의 중국산 소재·장비 비중이 문제될 수 있어 공급망 점검 필요",
 "counts": {
-"중국 견제": 11
+"중국 견제": 12
 },
-"pending": 11,
+"pending": 12,
 "laws": [],
-"n": 11
+"n": 12
 },
 {
 "id": "minerals",
@@ -130,16 +130,16 @@
 "bills": "인허가 단축·행정명령 법제화, 국가 핵심광물위원회 신설, 해외 광물 투자·동맹 협력, 재활용·회수 지원 (일부 하원 통과)",
 "korea": "비중국 원료 조달 선택지가 늘어 긍정적. 미국 내 광물·정련 투자 지원이 생기면 소재사 합작 기회",
 "counts": {
-"중국 견제": 5,
+"중국 견제": 6,
 "규제 강화": 2,
 "지원 확대": 41,
 "기타": 1
 },
-"pending": 49,
+"pending": 50,
 "laws": [
 "H.R. 973"
 ],
-"n": 50
+"n": 51
 },
 {
 "id": "emissions",
@@ -209,11 +209,11 @@
 "bills": "에너지저장 안전·프로그램 개편, 철도 회생제동·저장 지원",
 "korea": "미국 ESS 수요는 3사의 북미 LFP 라인 전환 수요처. 지원 확대는 긍정적",
 "counts": {
-"지원 확대": 2
+"지원 확대": 4
 },
-"pending": 2,
+"pending": 4,
 "laws": [],
-"n": 2
+"n": 4
 },
 {
 "id": "safety",
@@ -338,9 +338,9 @@
 "id": "119-hr973"
 },
 {
-"date": "2026-12-14",
-"label": "H.R. 8730 한 원 통과",
-"note": "상원 본회의 일정 등록",
+"date": "2026-12-16",
+"label": "H.R. 8730 양원 통과",
+"note": "토론이 끝나면 찬성과 반대가 요구되고 명령되었습니다. 8항, 규칙 XX의 조항에 따라 의장은 해당 동의에 대한 추가 절차가 연기될 것이라고 발표했습니다.",
 "kind": "진행",
 "id": "119-hr8730"
 },
@@ -354,8 +354,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-17T06:49+00:00",
-"updated": "2026-12-17T15:49+09:00",
+"checked": "2026-12-17T13:53+00:00",
+"updated": "2026-12-17T22:53+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -384,10 +384,10 @@
 "official_ko": "외국의 적과 관련된 자동차와 관련 소프트웨어 및 하드웨어의 미국 내 주간 상업 도입을 위한 수입, 제조, 판매, 판매 제안, 재판매 또는 도입 또는 배송을 금지합니다.",
 "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
 "introduced": "2026-05-11",
-"latest": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 773.",
-"latest_ko": "상원 본회의 일정 등록",
-"latest_date": "2026-12-14",
-"stage": 2,
+"latest": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed.",
+"latest_ko": "토론이 끝나면 찬성과 반대가 요구되고 명령되었습니다. 8항, 규칙 XX의 조항에 따라 의장은 해당 동의에 대한 추가 절차가 연기될 것이라고 발표했습니다.",
+"latest_date": "2026-12-16",
+"stage": 3,
 "sponsor": {
 "name": "Rep. Moolenaar, John R. [R-MI-2]",
 "first": "John",
@@ -409,14 +409,144 @@
 "china": true,
 "summary": "This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea. Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.",
 "summary_ko": "이 법안은 중국, 러시아, 이란 또는 북한과 관련된 자동차와 관련 소프트웨어, 차량 연결 시스템 하드웨어 구성요소의 미국 주간 상거래에 대한 수입, 제조, 판매, 재판매 또는 도입을 금지합니다. 상무부 산하 BIS(Bureau of Industry and Security)가 관리하는 현행 규정은 중국이나 러시아의 관할권이나 지시를 받는 사람이 소유, 통제하거나 그 대상이 되는 사람이 설계, 개발, 제조 또는 공급한 차량 연결 시스템 하드웨어 및 해당 소프트웨어와 관련된 거래를 금지합니다.",
-"updated": "2026-12-16T12:08:29Z",
+"updated": "2026-12-17T12:29:58Z",
 "issues": [
 "china"
 ],
 "dir": "중국 견제",
 "group": "connected vehicle security act",
 "seen": "2026-12-04T16:22+09:00",
-"changed": "2026-12-16T02:02+09:00"
+"changed": "2026-12-17T22:53+09:00"
+},
+{
+"id": "119-hr11525",
+"type": "HR",
+"number": "11525",
+"label": "H.R. 11525",
+"chamber": "하원",
+"title": "To provide for the consideration of investment in energy storage systems by electric utilities as part of integrated resource planning, and for other purposes.",
+"full": "",
+"official": "To provide for the consideration of investment in energy storage systems by electric utilities as part of integrated resource planning.",
+"official_ko": "통합 자원 계획의 일환으로 전력회사의 에너지 저장 시스템에 대한 투자 고려 사항을 제공합니다.",
+"url": "https://www.congress.gov/bill/119th-congress/house-bill/11525",
+"introduced": "2026-12-16",
+"latest": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+"latest_ko": "하원 에너지·상업위원회 등 회부",
+"latest_date": "2026-12-16",
+"stage": 0,
+"sponsor": {
+"name": "Rep. Takano, Mark [D-CA-39]",
+"first": "Mark",
+"last": "Takano",
+"party": "D",
+"state": "CA",
+"id": "T000472"
+},
+"cosponsors": {
+"n": 0
+},
+"policy_area": "",
+"topics": [
+"배터리·제조"
+],
+"china": false,
+"summary": "",
+"summary_ko": "",
+"updated": "2026-12-17T12:30:04Z",
+"issues": [
+"ess"
+],
+"dir": "지원 확대",
+"group": "to provide for the consideration of investment in energy storage systems by electric utilities as part of integrated resource planning and for other purposes",
+"seen": "2026-12-17T22:53+09:00",
+"changed": ""
+},
+{
+"id": "119-hr11524",
+"type": "HR",
+"number": "11524",
+"label": "H.R. 11524",
+"chamber": "하원",
+"title": "To require the Secretary of Energy to carry out an energy storage research program, loan program, and technical assistance and grant program, and for other purposes.",
+"full": "",
+"official": "To require the Secretary of Energy to carry out an energy storage research program, loan program, and technical assistance and grant program.",
+"official_ko": "에너지부 장관에게 에너지 저장 연구 프로그램, 대출 프로그램, 기술 지원 및 보조금 프로그램을 수행하도록 요구합니다.",
+"url": "https://www.congress.gov/bill/119th-congress/house-bill/11524",
+"introduced": "2026-12-16",
+"latest": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+"latest_ko": "하원 에너지·상업위원회 등 회부",
+"latest_date": "2026-12-16",
+"stage": 0,
+"sponsor": {
+"name": "Rep. Takano, Mark [D-CA-39]",
+"first": "Mark",
+"last": "Takano",
+"party": "D",
+"state": "CA",
+"id": "T000472"
+},
+"cosponsors": {
+"n": 0
+},
+"policy_area": "",
+"topics": [
+"배터리·제조"
+],
+"china": false,
+"summary": "",
+"summary_ko": "",
+"updated": "2026-12-17T12:30:19Z",
+"issues": [
+"ess"
+],
+"dir": "지원 확대",
+"group": "to require the secretary of energy to carry out an energy storage research program loan program and technical assistance and grant program and for other purposes",
+"seen": "2026-12-17T22:53+09:00",
+"changed": ""
+},
+{
+"id": "119-hr11468",
+"type": "HR",
+"number": "11468",
+"label": "H.R. 11468",
+"chamber": "하원",
+"title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include critical minerals, and for other purposes.",
+"full": "",
+"official": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include critical minerals.",
+"official_ko": "미국 수출입은행의 중국 및 전환 수출 프로그램을 재승인하고, 주요 광물을 포함하도록 CTEP 적용 범위를 확대합니다.",
+"url": "https://www.congress.gov/bill/119th-congress/house-bill/11468",
+"introduced": "2026-12-16",
+"latest": "Referred to the House Committee on Financial Services.",
+"latest_ko": "하원 금융서비스위원회 회부",
+"latest_date": "2026-12-16",
+"stage": 0,
+"sponsor": {
+"name": "Rep. Himes, James A. [D-CT-4]",
+"first": "James",
+"last": "Himes",
+"party": "D",
+"state": "CT",
+"id": "H001047"
+},
+"cosponsors": {
+"n": 0
+},
+"policy_area": "",
+"topics": [
+"핵심광물"
+],
+"china": true,
+"summary": "",
+"summary_ko": "",
+"updated": "2026-12-17T12:30:31Z",
+"issues": [
+"china",
+"minerals"
+],
+"dir": "중국 견제",
+"group": "to reauthorize the china and transformational exports program of the export import bank of the united states to expand ctep coverage to include critical minerals and for other purposes",
+"seen": "2026-12-17T22:53+09:00",
+"changed": ""
 },
 {
 "id": "119-s5587",
