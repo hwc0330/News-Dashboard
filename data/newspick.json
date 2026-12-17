@@ -1,5 +1,55 @@
 [
  {
+  "id": 11612,
+  "date": "12월 17일 목요일",
+  "posted": "2026-12-17T08:05+09:00",
+  "url": "https://t.me/cjdbj/11612",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "시장",
+    "title": "프라운호퍼 ISI, 유럽 전기차 57% 한국 배터리 탑재…중국 37%",
+    "source": "더구루",
+    "url": "https://han.gl/M1rSB"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "삼성SDI, 삼성전자 휴머노이드에 2170 셀 ’투트랙‘ 전략",
+    "source": "디일렉",
+    "url": "https://han.gl/uTOMV"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "자원",
+    "title": "짐바브웨, 리튬 정광 수출금지 유예 검토…1월 1일 시한은 유지",
+    "source": "마이닝닷컴",
+    "url": "https://han.gl/17FrM"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "미 232조 배터리 조사 관보 게재…의견 마감 1월 6일",
+    "source": "미 연방관보",
+    "url": "https://han.gl/vLg9x"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU 의장국, 한국 일본 車부품 유럽산 제외…배터리는 별도 트랙",
+    "source": "아주경제",
+    "url": "https://han.gl/EU6zk"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "美·멕시코 차 관세 인하 합의 불발…중국산 규제 맞교환 논의",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/Gi3Mz"
+   }
+  ]
+ },
+ {
   "id": 11605,
   "date": "12월 15일 화요일",
   "posted": "2026-12-15T08:16+09:00",
@@ -4383,42 +4433,6 @@
     "title": "테슬라, 베를린 공장 생산 20% 증대 추진",
     "source": "CNBC",
     "url": "https://han.gl/31X0H"
-   }
-  ]
- },
- {
-  "id": 11043,
-  "date": "6월 23일 화요일",
-  "posted": "2026-06-23T08:24+09:00",
-  "url": "https://t.me/cjdbj/11043",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "더블유씨피, 테슬라 4680 분리막 공급 임박",
-    "source": "디일렉",
-    "url": "https://han.gl/an9Fg"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "LG화학, AI 수요 대응 CCL 증설 추진",
-    "source": "헤럴드경제",
-    "url": "https://han.gl/To9aK"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "유럽, 2025년 ESS 13.5GW 신규 설치",
-    "source": "ess news",
-    "url": "https://han.gl/4bnBK"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "CATL, 세계 첫 검증 나트륨 ESS 공개",
-    "source": "cnevpost",
-    "url": "https://han.gl/Z3Erm"
    }
   ]
  }
