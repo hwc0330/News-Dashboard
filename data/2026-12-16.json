@@ -2764,8 +2764,8 @@
   "key": false,
   "region": "",
   "policy": "",
-  "title": "Tesla輔助駕駛獲歐盟點頭 2027年1月可望全境上路",
-  "original": "",
+  "title": "Tesla의 운전 보조 장치는 EU 승인을 획득했으며 2027년 1월 전국 도로에 운행될 예정이다",
+  "original": "Tesla輔助駕駛獲歐盟點頭 2027年1月可望全境上路",
   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778344_TQM2EDI55KUACJ3O567IB",
   "source": "DIGITIMES",
   "published": "2026-12-16T12:39+09:00",
@@ -2784,5 +2784,19 @@
   "source": "DIGITIMES",
   "published": "2026-12-16T12:31+09:00",
   "first_seen": "2026-12-17T09:50+09:00"
+ },
+ {
+  "section": "배터리 셀/소재/광물",
+  "tag": "기업",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "LIFT, 퀘벡 Adina 리튬 프로젝트의 여름 시추 결과 발표",
+  "original": "LIFT Announces Results from Summer Drilling at the Adina Lithium Project, Québec",
+  "url": "https://news.metal.com/newscontent/6QBVU7MCULU43CYW4MWP2YURJFIFTTK3ILAHXLQ-lift-announces-results-from-summer-drilling-at-the-adina-lithium-project-québec",
+  "source": "SMM",
+  "published": "2026-12-16T21:05+09:00",
+  "first_seen": "2026-12-17T15:48+09:00"
  }
 ]
