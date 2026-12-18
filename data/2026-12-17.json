@@ -2905,7 +2905,7 @@
   "region": "",
   "policy": "",
   "title": "중국 민간 항공국에서는 필요한 경우가 아니면 기내에 보조 배터리를 휴대하지 않을 것을 권장한다",
-  "original": "民航局建议非必要不携带充电宝乘机",
+  "original": "民航局建议非必要不携带充电宝乘机(含视频)",
   "url": "https://www.caixin.com/2026-12-17/102516604.html",
   "source": "차이신",
   "published": "2026-12-17T01:00+09:00",
@@ -2933,7 +2933,7 @@
   "region": "",
   "policy": "",
   "title": "중국 민간 항공국에서는 필요한 경우가 아니면 기내에 보조 배터리를 휴대하지 않을 것을 권장한다",
-  "original": "民航局建议非必要不携带充电宝乘机",
+  "original": "民航局建议非必要不携带充电宝乘机(含视频)",
   "url": "https://companies.caixin.com/2026-12-17/102516607.html",
   "source": "차이신",
   "published": "2026-12-17T01:00+09:00",
@@ -3274,5 +3274,33 @@
   "source": "DIGITIMES",
   "published": "2026-12-17T12:17+09:00",
   "first_seen": "2026-12-18T07:42+09:00"
+ },
+ {
+  "section": "EV/ESS",
+  "tag": "정책",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "보조 배터리 탑승에 대한 새로운 규칙: 안전 계좌와 생계 계좌를 모두 계산해야 한다",
+  "original": "充电宝登机新规：安全账和民生账都要算",
+  "url": "http://www.eeo.com.cn/2026/1217/1129765.shtml",
+  "source": "경제관찰보",
+  "published": "2026-12-17T18:52+09:00",
+  "first_seen": "2026-12-18T16:31+09:00"
+ },
+ {
+  "section": "EV/ESS",
+  "tag": "기업",
+  "impact": "0",
+  "key": false,
+  "region": "US",
+  "policy": "미국",
+  "title": "에너지, 기후 및 전력망 보안 소위원회 청문회: \"2025 회계연도 에너지 예산부\"",
+  "original": "Energy, Climate, and Grid Security Subcommittee Hearing: \"The Fiscal Year 2025 Department of Energy Budget\"",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41THJUc1BKdzJ4SFJMdjJFbkpFMEFjcGdISE9MT2xkM0pvSVpMZ1g2OUtzWDNtV3hfNUJKWFQxM1Vndm54UHNjNUdNZjJFeEQwbzlGSEpWOXlfOUpRZmZZZ00zcXZwUGljWV9BT3dUMFRZbGdFSjNyNkJudXU?oc=5",
+  "source": "미 의회",
+  "published": "2026-12-17T17:41+09:00",
+  "first_seen": "2026-12-18T16:31+09:00"
  }
 ]

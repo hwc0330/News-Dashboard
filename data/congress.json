@@ -354,8 +354,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-17T22:43+00:00",
-"updated": "2026-12-18T07:43+09:00",
+"checked": "2026-12-18T07:32+00:00",
+"updated": "2026-12-18T16:32+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -538,7 +538,7 @@
 "china": true,
 "summary": "",
 "summary_ko": "",
-"updated": "2026-12-17T12:30:31Z",
+"updated": "2026-12-18T06:48:30Z",
 "issues": [
 "china",
 "minerals"
