@@ -1,5 +1,55 @@
 [
  {
+  "id": 11614,
+  "date": "12월 18일 금요일",
+  "posted": "2026-12-18T08:09+09:00",
+  "url": "https://t.me/cjdbj/11614",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "삼성SDI, 말레이시아에 150억 링깃 증설 제안…일자리 2천개",
+    "source": "허프포스트코리아",
+    "url": "https://han.gl/3nP6E"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "산업",
+    "title": "중국 음극재 점유율 94%…포스코퓨처엠, 흑연화 원가 50% 절감 추진",
+    "source": "전기신문",
+    "url": "https://han.gl/8yXjZ"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "미 의회, 중국산 차량 금지법 통과…중국 지분 25% 초과 업체 대상",
+    "source": "일렉트릭",
+    "url": "https://han.gl/ikdiH"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "중국, 미국과 관세휴전 추가 연장 이행 밝혀…내년 1월 10일 만료 앞둬",
+    "source": "머니투데이",
+    "url": "https://han.gl/YYM6U"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "기업",
+    "title": "GM·현대차, 북미 전기 밴 공동개발 중단 보도…2028년 양산 계획 무산",
+    "source": "일렉트릭",
+    "url": "https://han.gl/Tkgu5"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "전력거래소, 내년 상반기 4차 BESS 중앙계약시장 개설…물량 상당폭 확대",
+    "source": "CnEVPost",
+    "url": "https://han.gl/G3Q31"
+   }
+  ]
+ },
+ {
   "id": 11612,
   "date": "12월 17일 목요일",
   "posted": "2026-12-17T08:05+09:00",
@@ -4362,77 +4412,6 @@
     "title": "서진시스템, 삼성SDI와 美 ESS 인클로저 임가공 계약",
     "source": "디일렉",
     "url": "https://han.gl/zqclI"
-   }
-  ]
- },
- {
-  "id": 11045,
-  "date": "6월 26일 금요일",
-  "posted": "2026-06-26T08:38+09:00",
-  "url": "https://t.me/cjdbj/11045",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "CATL, 올해 나트륨이온 배터리 EV 1~2만대 탑재 전망",
-    "source": "CarnewsChina",
-    "url": "https://han.gl/8wS9G"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "삼성SDI, 美 포지나노에 300억원 투자",
-    "source": "디일렉",
-    "url": "https://han.gl/RicFU"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "LG엔솔, 모로코 리튬 정제소 투자 협상 진전",
-    "source": "더구루",
-    "url": "https://han.gl/ycvJv"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "성우, 멕시코 몬테레이에 1,850만 달러 배터리 부품 공장 건설",
-    "source": "글로벌 이코노믹",
-    "url": "https://han.gl/SvWB0"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "정책",
-    "title": "EU 전기차 판매 급증, 내연차 금지 완화 동력 약화",
-    "source": "Reuters",
-    "url": "https://han.gl/beUAN"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "유럽, 2030년까지 BESS에 42조원 투자 유치 경쟁",
-    "source": "글로벌이코노믹",
-    "url": "https://han.gl/ipdHi"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "영국 5월 차량 생산 2.7%↑…미국 수출 83% 급증",
-    "source": "Reuters",
-    "url": "https://han.gl/kcOM9"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "산업",
-    "title": "중국 EV, 캐나다 진출 본격화…美 시장 우회 전략",
-    "source": "Reuters",
-    "url": "https://han.gl/IK1cW"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "테슬라, 베를린 공장 생산 20% 증대 추진",
-    "source": "CNBC",
-    "url": "https://han.gl/31X0H"
    }
   ]
  }
