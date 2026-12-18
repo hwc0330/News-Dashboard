@@ -341,7 +341,7 @@
 {
 "date": "2026-12-17",
 "label": "H.R. 8730 양원 통과",
-"note": "Motion to reconsider laid on the table Agreed to without objection.",
+"note": "재심의 동의안이 테이블 위에 올려졌고 이의 없이 동의되었습니다.",
 "kind": "진행",
 "id": "119-hr8730"
 },
@@ -355,8 +355,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-18T14:25+00:00",
-"updated": "2026-12-18T23:25+09:00",
+"checked": "2026-12-18T22:54+00:00",
+"updated": "2026-12-19T07:54+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -386,7 +386,7 @@
 "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
 "introduced": "2026-05-11",
 "latest": "Motion to reconsider laid on the table Agreed to without objection.",
-"latest_ko": "",
+"latest_ko": "재심의 동의안이 테이블 위에 올려졌고 이의 없이 동의되었습니다.",
 "latest_date": "2026-12-17",
 "stage": 3,
 "sponsor": {
@@ -428,7 +428,7 @@
 "title": "To direct the Secretary of Defense to provide funding to solar photovoltaic and battery storage projects to certain military installations to improve the resiliency of electrical grids at such military installations, and for other purposes.",
 "full": "",
 "official": "To direct the Secretary of Defense to provide funding to solar photovoltaic and battery storage projects to certain military installations to improve the resiliency of electrical grids at such military installations.",
-"official_ko": "",
+"official_ko": "특정 군사 시설의 전력망 탄력성을 향상시키기 위해 특정 군사 시설에 태양광 발전 및 배터리 저장 프로젝트에 자금을 제공하도록 국방부 장관에게 지시합니다.",
 "url": "https://www.congress.gov/bill/119th-congress/house-bill/11535",
 "introduced": "2026-12-17",
 "latest": "Referred to the House Committee on Armed Services.",
