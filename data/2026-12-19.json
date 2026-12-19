@@ -1232,8 +1232,8 @@
   "first_seen": "2026-12-19T16:44+09:00"
  },
  {
-  "section": "배터리 셀/소재/광물",
-  "tag": "정책",
+  "section": "기타",
+  "tag": "기타",
   "impact": "0",
   "key": false,
   "region": "",
@@ -1471,7 +1471,7 @@
  },
  {
   "section": "배터리 셀/소재/광물",
-  "tag": "기술",
+  "tag": "기업",
   "impact": "0",
   "key": false,
   "region": "",
@@ -1603,7 +1603,7 @@
   "region": "",
   "policy": "",
   "title": "NIO Day의 신형 ET5T, 업계 최초 능동형 후방 충돌 방지 시스템 공식 출시",
-  "original": "蔚来NIO Day全新ET5T正式亮相 行业首发主动防追尾",
+  "original": "汽车帮 蔚来NIO Day全新ET5T正式亮相 行业首发主动防追尾",
   "url": "https://m.21jingji.com/article/20261219/herald/1887df474de4a3e5c4192f393af760ae.html",
   "source": "21세기경제보도",
   "published": "2026-12-19T01:00+09:00",
