@@ -3176,5 +3176,33 @@
   "source": "Utility Dive",
   "published": "2026-12-18T00:35+09:00",
   "first_seen": "2026-12-19T04:11+09:00"
+ },
+ {
+  "section": "EV/ESS",
+  "tag": "산업",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "(기자의눈) 질문은 넘치는데, 답할 사람이 없다",
+  "original": "",
+  "url": "https://www.electimes.com/news/articleView.html?idxno=376111",
+  "source": "전기신문",
+  "published": "2026-12-18T22:54+09:00",
+  "first_seen": "2026-12-19T10:57+09:00"
+ },
+ {
+  "section": "배터리 셀/소재/광물",
+  "tag": "기업",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "포스코퓨처엠, 글로벌 배터리·완성차社에 4200억원 음극재 수주",
+  "original": "",
+  "url": "https://www.electimes.com/news/articleView.html?idxno=376290",
+  "source": "전기신문",
+  "published": "2026-12-18T18:20+09:00",
+  "first_seen": "2026-12-19T10:57+09:00"
  }
 ]
