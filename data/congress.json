@@ -305,13 +305,6 @@
 "id": "119-hr9616"
 },
 {
-"date": "2026-09-16",
-"label": "H.R. 9615 한 원 통과",
-"note": "하원 통과 → 상원 환경·공공사업위원회 회부",
-"kind": "진행",
-"id": "119-hr9615"
-},
-{
 "date": "2026-11-03",
 "label": "중간선거",
 "note": "하원 전체·상원 1/3",
@@ -346,6 +339,13 @@
 "id": "119-hr8730"
 },
 {
+"date": "2026-12-20",
+"label": "S. 4784 위원회 통과",
+"note": "상원 토론 종결(클로처) 절차",
+"kind": "진행",
+"id": "119-s4784"
+},
+{
 "date": "2027-01-03",
 "label": "119대 의회 종료",
 "note": "계류 법안 자동 폐기, 120대에서 다시 발의해야",
@@ -355,8 +355,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-20T04:33+00:00",
-"updated": "2026-12-20T13:34+09:00",
+"checked": "2026-12-20T15:48+00:00",
+"updated": "2026-12-21T00:48+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -373,6 +373,50 @@
 "법률 제정"
 ],
 "bills": [
+{
+"id": "119-s4784",
+"type": "S",
+"number": "4784",
+"label": "S. 4784",
+"chamber": "상원",
+"title": "National Defense Authorization Act for Fiscal Year 2027",
+"full": "",
+"official": "An original bill to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year.",
+"official_ko": "2027 회계연도에 국방부의 군사 활동, 군사 건설, 에너지부의 국방 활동에 대한 예산을 승인하고 해당 회계연도의 군인 역량을 규정하는 위원회 자체 법안입니다.",
+"url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
+"introduced": "2026-06-15",
+"latest": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+"latest_ko": "상원 토론 종결(클로처) 절차",
+"latest_date": "2026-12-20",
+"stage": 1,
+"sponsor": {
+"name": "Sen. Wicker, Roger F. [R-MS]",
+"first": "Roger",
+"last": "Wicker",
+"party": "R",
+"state": "MS",
+"id": "W000437"
+},
+"cosponsors": {
+"n": 0
+},
+"policy_area": "Armed Forces and National Security",
+"topics": [
+"배터리·제조",
+"핵심광물"
+],
+"china": false,
+"summary": "This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).",
+"summary_ko": "이 법안은 국방부(DOD) 프로그램, 활동, 군사 건설뿐만 아니라 에너지부(DOE)의 국가 안보 프로그램에 대한 FY2027 정책과 권한을 명시합니다.",
+"updated": "2026-12-20T14:50:30Z",
+"issues": [
+"china"
+],
+"dir": "중국 견제",
+"group": "national defense authorization act for fiscal year 2027",
+"seen": "",
+"changed": "2026-12-21T00:48+09:00"
+},
 {
 "id": "119-hr8730",
 "type": "HR",
@@ -810,7 +854,7 @@
 "china": false,
 "summary": "This bill reauthorizes through FY2031 the Earth Mapping Resources Initiative, a U.S. Geological Survey (USGS) program charged with integrating and modernizing the mapping of U.S. natural resources, with a focus on critical mineral resources such as lithium and titanium. The bill also expands the initiative’s data integration functions and requires the USGS to give preference to U.S. contractors under the initiative.",
 "summary_ko": "이 법안은 리튬 및 티타늄과 같은 핵심 광물 자원에 중점을 두고 미국 천연 자원의 매핑을 통합하고 현대화하는 미국 지질 조사국(USGS) 프로그램인 지구 매핑 자원 이니셔티브(Earth Mapping Resources Initiative)를 FY2031까지 재승인합니다. 이 법안은 또한 이니셔티브의 데이터 통합 ​​기능을 확장하고 USGS가 이니셔티브에 따라 미국 계약자에게 우선권을 부여하도록 요구합니다.",
-"updated": "2026-12-20T03:35:58Z",
+"updated": "2026-12-20T14:50:28Z",
 "issues": [
 "minerals"
 ],
@@ -1439,50 +1483,6 @@
 ],
 "dir": "규제 완화",
 "group": "a joint resolution providing for congressional disapproval under chapter 8 of title 5 united states code of the rule submitted by the environmental protection agency relating to california state motor vehicle pollution control standards notice of decision granting a waiver of clean air act preemption for california s advanced clean car program and a within the scope conformation for california s zero emission vehicle amendments for 2017 and earlier model years",
-"seen": "",
-"changed": ""
-},
-{
-"id": "119-s4784",
-"type": "S",
-"number": "4784",
-"label": "S. 4784",
-"chamber": "상원",
-"title": "National Defense Authorization Act for Fiscal Year 2027",
-"full": "",
-"official": "An original bill to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year.",
-"official_ko": "2027 회계연도에 국방부의 군사 활동, 군사 건설, 에너지부의 국방 활동에 대한 예산을 승인하고 해당 회계연도의 군인 역량을 규정하는 위원회 자체 법안입니다.",
-"url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
-"introduced": "2026-06-15",
-"latest": "Motion to proceed to consideration of measure made in Senate. (CR S4276)",
-"latest_ko": "상원 심의 착수 동의",
-"latest_date": "2026-07-27",
-"stage": 1,
-"sponsor": {
-"name": "Sen. Wicker, Roger F. [R-MS]",
-"first": "Roger",
-"last": "Wicker",
-"party": "R",
-"state": "MS",
-"id": "W000437"
-},
-"cosponsors": {
-"n": 0
-},
-"policy_area": "Armed Forces and National Security",
-"topics": [
-"배터리·제조",
-"핵심광물"
-],
-"china": false,
-"summary": "This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).",
-"summary_ko": "이 법안은 국방부(DOD) 프로그램, 활동, 군사 건설뿐만 아니라 에너지부(DOE)의 국가 안보 프로그램에 대한 FY2027 정책과 권한을 명시합니다.",
-"updated": "2026-12-20T03:50:25Z",
-"issues": [
-"china"
-],
-"dir": "중국 견제",
-"group": "national defense authorization act for fiscal year 2027",
 "seen": "",
 "changed": ""
 },
@@ -2681,7 +2681,7 @@
 "china": false,
 "summary": "",
 "summary_ko": "",
-"updated": "2026-12-20T03:50:32Z",
+"updated": "2026-12-20T14:50:41Z",
 "issues": [
 "minerals"
 ],
@@ -3087,7 +3087,7 @@
 "china": false,
 "summary": "This bill allows the U.S. Geological Survey (USGS) to enter into a memorandum of understanding (MOU) to partner with a foreign country in mapping the country's reserves of critical minerals and rare earth elements. A critical mineral is any mineral, element, substance, or material designated as critical by USGS because it is essential to U.S. economic and national security, has a vulnerable supply chain, and serves an essential function in manufacturing a product. Rare earth elements have catalytic, magnetic, electrical, and luminescent properties vital for civilian and defense purposes.",
 "summary_ko": "이 법안은 미국 ​​지질조사국(USGS)이 외국과 협력하여 국가의 핵심 광물 및 희토류 매장량을 매핑하는 양해각서(MOU)를 체결할 수 있도록 허용합니다. 필수 광물은 미국 경제 및 국가 안보에 필수적이고, 취약한 공급망을 갖고, 제품 제조에 필수적인 기능을 수행하기 때문에 USGS가 중요하다고 지정한 모든 광물, 요소, 물질 또는 재료입니다. 희토류 원소는 민간 및 국방 목적에 필수적인 촉매, 자기, 전기 및 발광 특성을 가지고 있습니다.",
-"updated": "2026-12-20T03:50:31Z",
+"updated": "2026-12-20T14:50:40Z",
 "issues": [
 "minerals"
 ],
