@@ -1076,5 +1076,33 @@
   "source": "전기신문",
   "published": "2026-12-20T16:53+09:00",
   "first_seen": "2026-12-21T10:56+09:00"
+ },
+ {
+  "section": "기타",
+  "tag": "기타",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "김평래 디투엔지니어링 대표, 2026년 4분기 자랑스러운 중기인 선정",
+  "original": "",
+  "url": "https://www.electimes.com/news/articleView.html?idxno=376311",
+  "source": "전기신문",
+  "published": "2026-12-20T15:28+09:00",
+  "first_seen": "2026-12-21T17:43+09:00"
+ },
+ {
+  "section": "EV/ESS",
+  "tag": "기업",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "테슬라는 30억유로를 투자해 베를린 기가팩토리를 확장하고 2029년 사이버캡을 양산하며 현지 셀 생산능력도 확대할 계획이다",
+  "original": "特斯拉拟投30亿欧元扩建柏林超级工厂 2029年量产Cybercab并扩大本地电芯产能",
+  "url": "http://www.icbattery.com/news/show-htm-itemid-66274.html",
+  "source": "신뤄리튬전지망",
+  "published": "2026-12-20T01:00+09:00",
+  "first_seen": "2026-12-21T17:43+09:00"
  }
 ]
