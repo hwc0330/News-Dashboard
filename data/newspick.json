@@ -1,5 +1,90 @@
 [
  {
+  "id": 11615,
+  "date": "12월 18일 금요일",
+  "posted": "2026-12-21T08:08+09:00",
+  "url": "https://t.me/cjdbj/11615",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "포스코퓨처엠, 4209억원 음극재 공급…양극재 계약 변경",
+    "source": "디일렉",
+    "url": "https://han.gl/RYfRV"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "동화일렉트로라이트, 美 ESS용 전해액 3만톤 추가 수주",
+    "source": "디일렉",
+    "url": "https://han.gl/VzZpv"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "삼성SDI, 美 인디애나 단독공장 장비 입찰…3000억원 규모",
+    "source": "디일렉",
+    "url": "https://han.gl/F0QTw"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "시장",
+    "title": "중국 탄산리튬 선물 주간 9.8% 급등…재고 감소에 반등",
+    "source": "블룸버그",
+    "url": "https://han.gl/BglLD"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "SK넥실리스 동박 특허 뮌헨 승소…솔루스는 항소·무효소송",
+    "source": "블로터",
+    "url": "https://han.gl/zBC37"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "美 의회, 커넥티드카법 최종 통과…中 차량·소프트웨어 단계적 금지",
+    "source": "Drive Tesla",
+    "url": "https://han.gl/IYDVP"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "시장",
+    "title": "올해 글로벌 계통용 ESS 설치 368GWh…中 비중 50% 밑으로",
+    "source": "ESS News",
+    "url": "https://han.gl/7R9rG"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "전력거래소, 내년 상반기 4차 BESS 중앙계약시장 개설…물량 상당폭 확대",
+    "source": "전기신문",
+    "url": "https://han.gl/G3Q31"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "기업",
+    "title": "한화에너지, 이탈리아 ESS 프로젝트 2건 매각…하반기 1.6GWh",
+    "source": "더구루",
+    "url": "https://han.gl/a6NtE"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU·영국, 전기차 원산지 규정 2년 유예 합의 전망",
+    "source": "디지털타임스",
+    "url": "https://han.gl/BSDkl"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "시장",
+    "title": "중국 탄산리튬 선물 주간 9.8% 급등…재고 감소에 반등",
+    "source": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-lithium-futures-jump-as-falling-stockpiles-improve-outlook"
+   }
+  ]
+ },
+ {
   "id": 11614,
   "date": "12월 18일 금요일",
   "posted": "2026-12-18T08:09+09:00",
@@ -4369,49 +4454,6 @@
     "title": "테슬라, 사이버캡 첫 양산차 오스틴 공도 테스트 개시",
     "source": "Electrek",
     "url": "https://han.gl/ptGmL"
-   }
-  ]
- },
- {
-  "id": 11049,
-  "date": "6월 30일 화요일",
-  "posted": "2026-06-30T07:58+09:00",
-  "url": "https://t.me/cjdbj/11049",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "삼성SDI, 울산서 전고체 배터리·ESS 투자 확대",
-    "source": "MBC",
-    "url": "https://han.gl/6d5NW"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "CATL 지엔샤워 리튬광산, 안전인증 확보…재가동 임박",
-    "source": "cnevpost",
-    "url": "https://han.gl/4SWnU"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "정책",
-    "title": "EU, 3자 협약 체결…ESS 연간 45GW로 확대",
-    "source": "ESS news",
-    "url": "https://han.gl/qM2Op"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "정책",
-    "title": "브라질, 전기차 현지 조립생산 부품에 무관세 쿼터 부여",
-    "source": "글로벌 이코노믹",
-    "url": "https://han.gl/qcUrU"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "서진시스템, 삼성SDI와 美 ESS 인클로저 임가공 계약",
-    "source": "디일렉",
-    "url": "https://han.gl/zqclI"
    }
   ]
  }
