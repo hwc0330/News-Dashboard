@@ -1,5 +1,62 @@
 [
  {
+  "id": 11620,
+  "date": "12월 22일 화요일",
+  "posted": "2026-12-22T08:06+09:00",
+  "url": "https://t.me/cjdbj/11620",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "美 상무부 배터리 232조 조사, 관세·최저가 가능성 64%…한국 포함 전 세계 대상",
+    "source": "ESS News",
+    "url": "https://han.gl/4GUI2"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "SK온·네오볼타, 9GWh ESS 배터리 팩 공급계약…美 조지아 LFP 셀 연계",
+    "source": "더구루",
+    "url": "https://han.gl/pc8hi"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "LG엔솔, 한화에어로 장갑차 E-타이곤에 4695 배터리 공급",
+    "source": "디일렉",
+    "url": "https://han.gl/y5pgW"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "시장",
+    "title": "소형 배터리 수출 1~11월 15억3342만달러, 69% 증가…로봇·드론 수요",
+    "source": "머니투데이",
+    "url": "https://han.gl/0iWMu"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU 회원국, 내연기관 금지 완화·’메이드 인 유럽‘ 협상 결렬…2027년으로 연기",
+    "source": "electrive",
+    "url": "https://han.gl/B0kUo"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU 집행위, 크로아티아·네덜란드 사회기후계획 승인…전기차 보조금 포함",
+    "source": "electrive",
+    "url": "https://han.gl/nhgsL"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU·영국, 전기차 원산지 규정 2년 유예…2028년 말까지 무관세",
+    "source": "로이터",
+    "url": "https://han.gl/Zgt5R"
+   }
+  ]
+ },
+ {
   "id": 11615,
   "date": "12월 18일 금요일",
   "posted": "2026-12-21T08:08+09:00",
@@ -4404,56 +4461,6 @@
     "title": "폭스바겐, 中 개발 모델 유럽 수출·현지 생산 검토",
     "source": "electrive",
     "url": "https://han.gl/PTMdd"
-   }
-  ]
- },
- {
-  "id": 11051,
-  "date": "7월 1일 수요일",
-  "posted": "2026-07-01T08:19+09:00",
-  "url": "https://t.me/cjdbj/11051",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "정책",
-    "title": "호남 반도체·AI 데이터센터 구축에 ESS 수요 급증 전망",
-    "source": "조선비즈",
-    "url": "https://han.gl/LqjGK"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "포드·CATL 미시간 LFP 배터리 공장 가동 개시",
-    "source": "글로벌이코노믹",
-    "url": "https://han.gl/UX2X2"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "정책",
-    "title": "中, 7월 1일 'No fire, no explosion' 배터리 안전 기준 시행",
-    "source": "cnevpost",
-    "url": "https://han.gl/bc1tQ"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "파나소닉, 美 캔자스 공장서 데이터센터용 배터리 생산",
-    "source": "Reuters",
-    "url": "https://han.gl/KCpUV"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "BMW, 美 사우스캐롤라이나 EV 생산에 1.7조원 투자 완료",
-    "source": "Reuters",
-    "url": "https://han.gl/BWZG4"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "테슬라, 사이버캡 첫 양산차 오스틴 공도 테스트 개시",
-    "source": "Electrek",
-    "url": "https://han.gl/ptGmL"
    }
   ]
  }
