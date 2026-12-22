@@ -113,11 +113,11 @@
 "bills": "국토안보부 외국 적대국 배터리 조달 금지(하원 통과), 중국 정제 코발트 수입 금지, 중국산 차량·기술 조달 금지",
 "korea": "중국 배터리 배제가 넓어질수록 3사에 반사이익. 단 3사의 중국산 소재·장비 비중이 문제될 수 있어 공급망 점검 필요",
 "counts": {
-"중국 견제": 12
+"중국 견제": 13
 },
-"pending": 12,
+"pending": 13,
 "laws": [],
-"n": 12
+"n": 13
 },
 {
 "id": "minerals",
@@ -130,16 +130,16 @@
 "bills": "인허가 단축·행정명령 법제화, 국가 핵심광물위원회 신설, 해외 광물 투자·동맹 협력, 재활용·회수 지원 (일부 하원 통과)",
 "korea": "비중국 원료 조달 선택지가 늘어 긍정적. 미국 내 광물·정련 투자 지원이 생기면 소재사 합작 기회",
 "counts": {
-"중국 견제": 6,
+"중국 견제": 7,
 "규제 강화": 2,
 "지원 확대": 41,
 "기타": 1
 },
-"pending": 50,
+"pending": 51,
 "laws": [
 "H.R. 973"
 ],
-"n": 51
+"n": 52
 },
 {
 "id": "emissions",
@@ -355,8 +355,8 @@
 ],
 "conf_hash": "1b2174f2414f",
 "congress": 119,
-"checked": "2026-12-22T07:27+00:00",
-"updated": "2026-12-22T16:28+09:00",
+"checked": "2026-12-22T15:16+00:00",
+"updated": "2026-12-23T00:17+09:00",
 "topics": [
 "전기차 세액공제",
 "배터리·제조",
@@ -373,6 +373,50 @@
 "법률 제정"
 ],
 "bills": [
+{
+"id": "119-hr11595",
+"type": "HR",
+"number": "11595",
+"label": "H.R. 11595",
+"chamber": "하원",
+"title": "To amend the National Defense Authorization Act for Fiscal Year 2023 to extend the assessments and reports of the Comptroller General of the United States relating to compliance with procurement requirements relating to rare earth elements and strategic and critical materials, and for other purposes.",
+"full": "",
+"official": "To amend the National Defense Authorization Act for Fiscal Year 2023 to extend the assessments and reports of the Comptroller General of the United States relating to compliance with procurement requirements relating to rare earth elements and strategic and critical materials.",
+"official_ko": "2023 회계연도 국방수권법(National Defense Authorization Act)을 개정하여 희토류 원소 및 전략 및 핵심 물질과 관련된 조달 요구 사항 준수와 관련된 미국 감사원장의 평가 및 보고를 확대합니다.",
+"url": "https://www.congress.gov/bill/119th-congress/house-bill/11595",
+"introduced": "2026-12-21",
+"latest": "Referred to the House Committee on Armed Services.",
+"latest_ko": "하원 군사위원회 회부",
+"latest_date": "2026-12-21",
+"stage": 0,
+"sponsor": {
+"name": "Rep. Elfreth, Sarah [D-MD-3]",
+"first": "Sarah",
+"last": "Elfreth",
+"party": "D",
+"state": "MD",
+"id": "E000301"
+},
+"cosponsors": {
+"n": 0
+},
+"policy_area": "",
+"topics": [
+"핵심광물"
+],
+"china": false,
+"summary": "",
+"summary_ko": "",
+"updated": "2026-12-22T09:05:43Z",
+"issues": [
+"china",
+"minerals"
+],
+"dir": "중국 견제",
+"group": "to amend the national defense authorization act for fiscal year 2023 to extend the assessments and reports of the comptroller general of the united states relating to compliance with procurement requirements relating to rare earth elements and strategic and critical materials and for other purposes",
+"seen": "2026-12-23T00:16+09:00",
+"changed": ""
+},
 {
 "id": "119-s4784",
 "type": "S",
@@ -408,7 +452,7 @@
 "china": false,
 "summary": "This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).",
 "summary_ko": "이 법안은 국방부(DOD) 프로그램, 활동, 군사 건설뿐만 아니라 에너지부(DOE)의 국가 안보 프로그램에 대한 FY2027 정책과 권한을 명시합니다.",
-"updated": "2026-12-22T06:50:19Z",
+"updated": "2026-12-22T14:20:20Z",
 "issues": [
 "china"
 ],
@@ -454,7 +498,7 @@
 "china": true,
 "summary": "This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea. Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.",
 "summary_ko": "이 법안은 중국, 러시아, 이란 또는 북한과 관련된 자동차와 관련 소프트웨어, 차량 연결 시스템 하드웨어 구성요소의 미국 주간 상거래에 대한 수입, 제조, 판매, 재판매 또는 도입을 금지합니다. 상무부 산하 BIS(Bureau of Industry and Security)가 관리하는 현행 규정은 중국이나 러시아의 관할권이나 지시를 받는 사람이 소유, 통제하거나 그 대상이 되는 사람이 설계, 개발, 제조 또는 공급한 차량 연결 시스템 하드웨어 및 해당 소프트웨어와 관련된 거래를 금지합니다.",
-"updated": "2026-12-21T21:44:14Z",
+"updated": "2026-12-22T12:08:20Z",
 "issues": [
 "china"
 ],
@@ -469,8 +513,8 @@
 "number": "11535",
 "label": "H.R. 11535",
 "chamber": "하원",
-"title": "To direct the Secretary of Defense to provide funding to solar photovoltaic and battery storage projects to certain military installations to improve the resiliency of electrical grids at such military installations, and for other purposes.",
-"full": "",
+"title": "BRIGHT Act of 2026",
+"full": "Base Resiliency Improvement with Grid-Helping Technology Act of 2026",
 "official": "To direct the Secretary of Defense to provide funding to solar photovoltaic and battery storage projects to certain military installations to improve the resiliency of electrical grids at such military installations.",
 "official_ko": "특정 군사 시설의 전력망 탄력성을 향상시키기 위해 특정 군사 시설에 태양광 발전 및 배터리 저장 프로젝트에 자금을 제공하도록 국방부 장관에게 지시합니다.",
 "url": "https://www.congress.gov/bill/119th-congress/house-bill/11535",
@@ -499,12 +543,12 @@
 "china": false,
 "summary": "",
 "summary_ko": "",
-"updated": "2026-12-18T09:07:20Z",
+"updated": "2026-12-22T07:34:05Z",
 "issues": [
 "other"
 ],
 "dir": "기타",
-"group": "to direct the secretary of defense to provide funding to solar photovoltaic and battery storage projects to certain military installations to improve the resiliency of electrical grids at such military installations and for other purposes",
+"group": "base resiliency improvement with grid helping technology act",
 "seen": "2026-12-18T23:25+09:00",
 "changed": ""
 },
@@ -854,7 +898,7 @@
 "china": false,
 "summary": "This bill reauthorizes through FY2031 the Earth Mapping Resources Initiative, a U.S. Geological Survey (USGS) program charged with integrating and modernizing the mapping of U.S. natural resources, with a focus on critical mineral resources such as lithium and titanium. The bill also expands the initiative’s data integration functions and requires the USGS to give preference to U.S. contractors under the initiative.",
 "summary_ko": "이 법안은 리튬 및 티타늄과 같은 핵심 광물 자원에 중점을 두고 미국 천연 자원의 매핑을 통합하고 현대화하는 미국 지질 조사국(USGS) 프로그램인 지구 매핑 자원 이니셔티브(Earth Mapping Resources Initiative)를 FY2031까지 재승인합니다. 이 법안은 또한 이니셔티브의 데이터 통합 ​​기능을 확장하고 USGS가 이니셔티브에 따라 미국 계약자에게 우선권을 부여하도록 요구합니다.",
-"updated": "2026-12-22T06:50:19Z",
+"updated": "2026-12-22T14:20:19Z",
 "issues": [
 "minerals"
 ],
@@ -2681,7 +2725,7 @@
 "china": false,
 "summary": "",
 "summary_ko": "",
-"updated": "2026-12-22T06:50:25Z",
+"updated": "2026-12-22T14:50:31Z",
 "issues": [
 "minerals"
 ],
@@ -3087,7 +3131,7 @@
 "china": false,
 "summary": "This bill allows the U.S. Geological Survey (USGS) to enter into a memorandum of understanding (MOU) to partner with a foreign country in mapping the country's reserves of critical minerals and rare earth elements. A critical mineral is any mineral, element, substance, or material designated as critical by USGS because it is essential to U.S. economic and national security, has a vulnerable supply chain, and serves an essential function in manufacturing a product. Rare earth elements have catalytic, magnetic, electrical, and luminescent properties vital for civilian and defense purposes.",
 "summary_ko": "이 법안은 미국 ​​지질조사국(USGS)이 외국과 협력하여 국가의 핵심 광물 및 희토류 매장량을 매핑하는 양해각서(MOU)를 체결할 수 있도록 허용합니다. 필수 광물은 미국 경제 및 국가 안보에 필수적이고, 취약한 공급망을 갖고, 제품 제조에 필수적인 기능을 수행하기 때문에 USGS가 중요하다고 지정한 모든 광물, 요소, 물질 또는 재료입니다. 희토류 원소는 민간 및 국방 목적에 필수적인 촉매, 자기, 전기 및 발광 특성을 가지고 있습니다.",
-"updated": "2026-12-22T06:50:25Z",
+"updated": "2026-12-22T14:50:31Z",
 "issues": [
 "minerals"
 ],
