@@ -1,0 +1,44 @@
+[
+ {
+  "section": "배터리 셀/소재/광물",
+  "tag": "정책",
+  "impact": "0",
+  "key": false,
+  "region": "EU",
+  "policy": "유럽",
+  "title": "독일, 전력망 관세 개혁 마무리, 배터리 보관 기한 유지",
+  "original": "Germany finalizes grid tariff reform, keeps battery storage deadline",
+  "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
+  "source": "pv magazine",
+  "published": "2026-12-24T00:05+09:00",
+  "first_seen": "2026-12-24T00:06+09:00"
+ },
+ {
+  "section": "EV/ESS",
+  "tag": "기업",
+  "impact": "0",
+  "key": false,
+  "region": "US",
+  "policy": "",
+  "title": "Tesla Robotaxi는 타이어를 잃어버렸고, 불꽃이 튀는 동안 맨 가장자리에서 계속 운전했다",
+  "original": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
+  "url": "https://electrek.co/2026/12/23/tesla-robotaxi-missing-tire-bare-rim-sparks/",
+  "source": "Electrek",
+  "published": "2026-12-24T00:02+09:00",
+  "first_seen": "2026-12-24T00:06+09:00"
+ },
+ {
+  "section": "EV/ESS",
+  "tag": "기업",
+  "impact": "0",
+  "key": false,
+  "region": "US",
+  "policy": "",
+  "title": "Tesla Model S 신뢰성: 중고차는 수리 위험을 감수할 가치가 있나요?",
+  "original": "Tesla Model S Reliability: Is a Used One Worth the Repair Risk?",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT3ZyMDVIVDU4TW1GWGViSk1ZcXpCcDFia3RvMnpqUS1VbWlFQjNTcFQtLXRFdzJQYW1tMkFPaFpDSlAwYmtOUExOczlmMDlhbXl2cWJfTEVmSFZSMG9zaGVvVU1jbWdaam9jUC03d0FESEZiVTJLVW5ONnVwaXhvRm1DQTI0M3gzU3RrN3VlS0lnZl9QdUN6aXEzMA?oc=5",
+  "source": "Autoblog",
+  "published": "2026-12-24T00:00+09:00",
+  "first_seen": "2026-12-24T00:06+09:00"
+ }
+]
