@@ -3171,7 +3171,7 @@
   "region": "",
   "policy": "",
   "title": "〔자동차인사이드〕 토요타·닛산 하이브리드 공급 논의 보도…일본 완성차 재편 시험대",
-  "original": "",
+  "original": "[자동차 인사이드] 토요타·닛산 하이브리드 공급 논의 보도…일본 완성차 재편 시험대",
   "url": "https://www.g-enews.com/article/World/2026/12/2026122320203195662bd56fbc3c_1",
   "source": "글로벌이코노믹",
   "published": "2026-12-23T20:20+09:00",
@@ -3344,5 +3344,19 @@
   "source": "21세기경제보도",
   "published": "2026-12-23T01:00+09:00",
   "first_seen": "2026-12-24T05:39+09:00"
+ },
+ {
+  "section": "EV/ESS",
+  "tag": "기업",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "지투파워, 코레일 300억원 태양광 사업 우선협상대상자 선정",
+  "original": "",
+  "url": "https://www.electimes.com/news/articleView.html?idxno=376587",
+  "source": "전기신문",
+  "published": "2026-12-23T21:51+09:00",
+  "first_seen": "2026-12-24T09:53+09:00"
  }
 ]
