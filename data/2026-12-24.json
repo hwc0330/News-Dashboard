@@ -1569,7 +1569,7 @@
  },
  {
   "section": "EV/ESS",
-  "tag": "정책",
+  "tag": "기업",
   "impact": "0",
   "key": false,
   "region": "",
@@ -2686,5 +2686,47 @@
   "source": "Utility Dive",
   "published": "2026-12-24T00:34+09:00",
   "first_seen": "2026-12-25T05:32+09:00"
+ },
+ {
+  "section": "배터리 셀/소재/광물",
+  "tag": "시장",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "샤오미, CALB에 9,930만 달러 투자… CATL 독주 흔드는 中 ‘공급망 다변화’",
+  "original": "",
+  "url": "https://www.g-enews.com/article/World/2026/12/2026122419124171980c8c1c064d_1",
+  "source": "글로벌이코노믹",
+  "published": "2026-12-24T19:12+09:00",
+  "first_seen": "2026-12-25T09:45+09:00"
+ },
+ {
+  "section": "EV/ESS",
+  "tag": "정책",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "러시아의 對日 ‘하이브리드 작전’ 확산… 영토·자산·인명까지 무기화",
+  "original": "",
+  "url": "https://www.g-enews.com/article/World/2026/12/2026122418592842490c8c1c064d_1",
+  "source": "글로벌이코노믹",
+  "published": "2026-12-24T18:59+09:00",
+  "first_seen": "2026-12-25T09:45+09:00"
+ },
+ {
+  "section": "배터리 셀/소재/광물",
+  "tag": "기업",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "[美 전력망 안보 심사 강화②] 미국산 배터리 누가 통제하나…LG엔솔·삼성SDI 계약 뜯어보니",
+  "original": "",
+  "url": "https://www.g-enews.com/article/World/2026/12/2026122417324488429a1f309431_1",
+  "source": "글로벌이코노믹",
+  "published": "2026-12-24T17:32+09:00",
+  "first_seen": "2026-12-25T09:45+09:00"
  }
 ]
