@@ -378,8 +378,8 @@
   "first_seen": "2026-12-26T22:32+09:00"
  },
  {
-  "section": "배터리 셀/소재/광물",
-  "tag": "기술",
+  "section": "EV/ESS",
+  "tag": "기업",
   "impact": "0",
   "key": false,
   "region": "",
@@ -463,13 +463,13 @@
  },
  {
   "section": "EV/ESS",
-  "tag": "기술",
+  "tag": "기업",
   "impact": "0",
   "key": false,
   "region": "",
   "policy": "",
   "title": "금융 거리 관측 '차이나 드래곤' 보고서: 6G, 양자, 상업용 항공우주 및 에너지 저장 장치가 규칙 정의 권리를 놓고 경쟁한다",
-  "original": "“中国龙”报告：6G、量子、商业航天与储能，争夺规则定义权",
+  "original": "金融街观察 “中国龙”报告：6G、量子、商业航天与储能，争夺规则定义权",
   "url": "https://m.21jingji.com/article/20261226/herald/28bb40ceb958435e0716c537363b5fac.html",
   "source": "21세기경제보도",
   "published": "2026-12-26T01:00+09:00",
