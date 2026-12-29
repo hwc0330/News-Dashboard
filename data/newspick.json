@@ -1,5 +1,69 @@
 [
  {
+  "id": 11623,
+  "date": "12월 29일 화요일",
+  "posted": "2026-12-29T08:21+09:00",
+  "url": "https://t.me/cjdbj/11623",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "중국 공신부, 2027년 리튬배터리 생산능력 조절 명시…1월 수출 환급 폐지",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/CEXdB"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "혼다, 닛산 지분 인수 검토…배터리 합작 출자 조건",
+    "source": "더구루",
+    "url": "https://han.gl/FKrho"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "도레이, 구미 분리막 자회사 스미토모화학에 매각",
+    "source": "디일렉",
+    "url": "https://han.gl/LhpQx"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "美 칩 수출통제법 서명 예고에 中 희토류 전면 금지 검토…흑연 등 일반허가 유예 변수",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/vpFzF"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "BYD ”美 투자 유치해야“…美 의회, 중국 EV 2042년까지 금지",
+    "source": "InsideEVs",
+    "url": "https://han.gl/eXOxG"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "캐나다 중국 EV 쿼터 4만9000대…인도네시아 경유 우회 가능성",
+    "source": "Drive Tesla Canada",
+    "url": "https://han.gl/KUTLi"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "아르헨 의원, 중국산 전기차 10년 수입 금지법 발의",
+    "source": "Drive Tesla Canada",
+    "url": "https://han.gl/NbC6Z"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU·영국 원산지 1월 강화…양극재 조달이 변수",
+    "source": "포쓰저널",
+    "url": "https://han.gl/Rx8ty"
+   }
+  ]
+ },
+ {
   "id": 11620,
   "date": "12월 22일 화요일",
   "posted": "2026-12-22T08:06+09:00",
@@ -4418,49 +4482,6 @@
     "title": "리비안, 2026년 EV 인도 전망 상향",
     "source": "Reuters",
     "url": "https://han.gl/PEzlE"
-   }
-  ]
- },
- {
-  "id": 11052,
-  "date": "7월 2일 목요일",
-  "posted": "2026-07-02T08:49+09:00",
-  "url": "https://t.me/cjdbj/11052",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "삼성SDI, 전고체 배터리 2027년 하반기 양산 목표",
-    "source": "중앙일보",
-    "url": "https://han.gl/NUGFs"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "산업",
-    "title": "CATL 장시 리튬광산, 6월 29일 생산 재개",
-    "source": "electrive",
-    "url": "https://han.gl/VnDtq"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "시장",
-    "title": "테슬라 6월 유럽 등록 급증…프랑스 2배 이상↑",
-    "source": "Reuters",
-    "url": "https://han.gl/gB3Fd"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "현대차 IONIQ 5·9, 상반기 미국 판매 호조",
-    "source": "Electrek",
-    "url": "https://han.gl/3vVxN"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "폭스바겐, 中 개발 모델 유럽 수출·현지 생산 검토",
-    "source": "electrive",
-    "url": "https://han.gl/PTMdd"
    }
   ]
  }
