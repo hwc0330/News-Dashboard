@@ -43,20 +43,6 @@
  },
  {
   "section": "배터리 셀/소재/광물",
-  "tag": "기업",
-  "impact": "0",
-  "key": false,
-  "region": "",
-  "policy": "",
-  "title": "미국이 쿠바를 공격한 후 Sherritt의 주식은 거의 두 배로 늘었다",
-  "original": "Sherritt shares nearly double after US strikes Cuba",
-  "url": "https://www.mining.com/sherritt-shares-nearly-double-after-us-strikes-cuba/",
-  "source": "MINING.COM",
-  "published": "2026-12-29T06:26+09:00",
-  "first_seen": "2026-12-29T07:44+09:00"
- },
- {
-  "section": "배터리 셀/소재/광물",
   "tag": "기술",
   "impact": "0",
   "key": false,
@@ -2322,5 +2308,19 @@
   "source": "21세기경제보도",
   "published": "2026-12-29T01:00+09:00",
   "first_seen": "2026-12-30T05:43+09:00"
+ },
+ {
+  "section": "배터리 셀/소재/광물",
+  "tag": "산업",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "中의 對日 희토류 수출 1년 만에 ‘45% 급감’… 갈수록 조여 오는 자원 압박",
+  "original": "",
+  "url": "https://www.g-enews.com/article/World/2026/12/2026122917375496810c8c1c064d_1",
+  "source": "글로벌이코노믹",
+  "published": "2026-12-29T17:37+09:00",
+  "first_seen": "2026-12-30T10:41+09:00"
  }
 ]

@@ -1,5 +1,55 @@
 [
  {
+  "id": 11626,
+  "date": "12월 30일 수요일",
+  "posted": "2026-12-30T08:46+09:00",
+  "url": "https://t.me/cjdbj/11626",
+  "items": [
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "인도 수딥파마, 韓 소재사와 인산철 공급 합의…증설이 관건",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/3T81I"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "기업",
+    "title": "천사첨단신소재, CATL에 3년 전해액 225만t 공급",
+    "source": "뉴스핌",
+    "url": "https://han.gl/xKysd"
+   },
+   {
+    "section": "배터리 셀/소재/광물",
+    "tag": "정책",
+    "title": "인도 PLI 배터리 40GWh 배정…실제 가동은 1.4GWh",
+    "source": "인도 중공업부",
+    "url": "https://han.gl/yiC6j"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "중국, 2027년 NEV 직접구매 보조금 부활…가격 6%·최대 1.3만위안",
+    "source": "CnEVPost",
+    "url": "https://han.gl/WqPez"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "BYD 부회장 ”미국, 현지 투자 유치해야“…의회는 중국 EV 금지법 통과",
+    "source": "InsideEVs",
+    "url": "https://han.gl/PHw6p"
+   },
+   {
+    "section": "EV/ESS",
+    "tag": "정책",
+    "title": "EU 한국산 하이브리드 쿼터 3주 만에 29% 소진…中·日보다 빠름",
+    "source": "글로벌이코노믹",
+    "url": "https://han.gl/jZi1v"
+   }
+  ]
+ },
+ {
   "id": 11623,
   "date": "12월 29일 화요일",
   "posted": "2026-12-29T08:21+09:00",
@@ -4446,42 +4496,6 @@
     "title": "인도 EV 판매, 6월 대부분 차종 증가…전기 승용차 월간 첫 3만대 돌파",
     "source": "EVreporter. com",
     "url": "https://han.gl/payp9"
-   }
-  ]
- },
- {
-  "id": 11055,
-  "date": "7월 3일 금요일",
-  "posted": "2026-07-03T08:31+09:00",
-  "url": "https://t.me/cjdbj/11055",
-  "items": [
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "정책",
-    "title": "헝가리 신정부, 배터리 공장 환경 규제 강화",
-    "source": "Reuters",
-    "url": "https://han.gl/iZbtx"
-   },
-   {
-    "section": "배터리 셀/소재/광물",
-    "tag": "기업",
-    "title": "삼성SDI, 천안에 9조원 차세대 배터리 투자",
-    "source": "이투데이",
-    "url": "https://han.gl/mz1Wk"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "테슬라 2Q 인도 48만로 전년대비 25% 증가",
-    "source": "electrek",
-    "url": "https://han.gl/y3QBJ"
-   },
-   {
-    "section": "EV/ESS",
-    "tag": "기업",
-    "title": "리비안, 2026년 EV 인도 전망 상향",
-    "source": "Reuters",
-    "url": "https://han.gl/PEzlE"
    }
   ]
  }
