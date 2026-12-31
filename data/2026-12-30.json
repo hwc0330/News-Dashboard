@@ -1995,7 +1995,7 @@
   "region": "",
   "policy": "유럽",
   "title": "헝가리 배터리협회장 보조금 분쟁 경고, 삼성SDI·SK온 등 한국계 투자 촉각",
-  "original": "",
+  "original": "헝가리 배터리협회장, 보조금 분쟁 경고...삼성SDI·SK온 등 한국계 투자 촉각",
   "url": "https://www.g-enews.com/article/World/2026/12/2026123021392650872bd56fbc3c_1",
   "source": "글로벌이코노믹",
   "published": "2026-12-30T21:39+09:00",
@@ -2051,7 +2051,7 @@
   "region": "US",
   "policy": "",
   "title": "Op-Ed: BYD EV의 기능에 감동받았나요? 글쎄, 내가 그렇게 말했잖아",
-  "original": "Op-Ed: Impressed by What BYD EVs Can Do? Well, I Told You So",
+  "original": "Op-Ed: Impressed By What BYD EVs Can Do? Well, I Told You So",
   "url": "https://cleantechnica.com/2026/12/30/op-ed-impressed-by-what-byd-evs-can-do-well-i-told-you-so/",
   "source": "CleanTechnica",
   "published": "2026-12-30T20:39+09:00",
@@ -2742,5 +2742,33 @@
   "source": "DIGITIMES",
   "published": "2026-12-30T10:26+09:00",
   "first_seen": "2026-12-31T07:30+09:00"
+ },
+ {
+  "section": "EV/ESS",
+  "tag": "시장",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "中 조선소, 세계 자동차 운반선 수주 ‘94% 독식’… 전기차 대폭발에 따른 해운 패권",
+  "original": "",
+  "url": "https://www.g-enews.com/article/World/2026/12/2026123020332886310c8c1c064d_1",
+  "source": "글로벌이코노믹",
+  "published": "2026-12-30T20:33+09:00",
+  "first_seen": "2026-12-31T12:04+09:00"
+ },
+ {
+  "section": "배터리 셀/소재/광물",
+  "tag": "산업",
+  "impact": "0",
+  "key": false,
+  "region": "",
+  "policy": "",
+  "title": "[전망 2027·세계 경제의 새 문법②] 비료와 전기차 배터리가 황(黃) 놓고 경쟁하는 시대",
+  "original": "",
+  "url": "https://www.g-enews.com/article/World/2026/12/2026123019331750589a1f309431_1",
+  "source": "글로벌이코노믹",
+  "published": "2026-12-30T19:33+09:00",
+  "first_seen": "2026-12-31T12:04+09:00"
  }
 ]
