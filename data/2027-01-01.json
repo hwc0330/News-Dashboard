@@ -1832,5 +1832,19 @@
   "source": "전기신문",
   "published": "2027-01-01T20:46+09:00",
   "first_seen": "2027-01-02T10:40+09:00"
+ },
+ {
+  "section": "기타",
+  "tag": "기타",
+  "impact": "0",
+  "key": false,
+  "region": "EU",
+  "policy": "",
+  "title": "2027년 전기 자동차: 유럽에 출시될 가장 중요한 신모델",
+  "original": "Electric cars in 2027: The most important new models coming to Europe",
+  "url": "https://www.electrive.com/2027/01/01/evs-launching-in-europe-in-2027/",
+  "source": "electrive",
+  "published": "2027-01-01T20:00+09:00",
+  "first_seen": "2027-01-03T00:50+09:00"
  }
 ]
